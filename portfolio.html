@@ -7,7 +7,8 @@
   <title>Team Portfolio | ONYX Robotics</title>
   <meta name="description" content="Meet the students behind FTC Team 31675 and see ONYX Robotics at practice.">
   <link rel="icon" href="onyx-kit-mark.png">
-  <link rel="stylesheet" href="site.css?v=team3">
+  <link rel="stylesheet" href="site.css?v=roster1">
+  <script defer src="portfolio-tabs.js?v=1"></script>
   <script defer src="portfolio-gallery.js?v=1"></script>
 </head>
 <body class="portfolio-page">
@@ -22,43 +23,98 @@
   </div>
 </header>
 <main id="main">
-  <section class="portfolio-cover" aria-labelledby="portfolio-title">
-    <div class="container cover-layout">
-      <div class="cover-copy">
-        <p class="eyebrow">FIRST Tech Challenge &middot; 31675</p>
-        <h1 id="portfolio-title">Team <span>portfolio</span></h1>
-        <p class="cover-location">Meet the ten-student robotics team at the Islamic Center of Brushy Creek in Cedar Park, Texas.</p>
-        <div class="cover-links"><a class="button" href="#members">Member profiles <span aria-hidden="true">&darr;</span></a><a class="quiet-link" href="#team-photos">Practice photos <span aria-hidden="true">&darr;</span></a></div>
+  <div class="container portfolio-head">
+    <p class="eyebrow">ONYX &middot; FTC 31675</p>
+    <h1>Team portfolio</h1>
+    <div class="portfolio-tabs" aria-label="Team portfolio sections">
+      <a href="#about">About the team</a>
+      <a href="#members">Meet the team</a>
+      <a href="#team-photos">Practice photos</a>
+    </div>
+  </div>
+  <section id="about" class="portfolio-panel" aria-labelledby="about-heading">
+    <div class="container about-layout">
+      <div>
+        <h2 id="about-heading">About the team</h2>
+        <p>We are a FIRST Tech Challenge (FTC) robotics team based in Cedar Park, Texas, made up of ten dedicated students who share a passion for innovation, engineering, and technology. Our team works together to design, build, and program competitive robots while developing valuable skills in problem-solving, teamwork, creativity, and leadership.</p>
+        <p>Beyond the competition field, we strive to inspire our community, promote STEM education, and encourage the next generation of innovators. Through collaboration, perseverance, and a commitment to continuous learning, we aim to turn creative ideas into reality and make a positive impact through robotics.</p>
       </div>
       <figure class="team-portrait">
-        <img src="onyx-team.jpg" width="1600" height="1200" alt="The ONYX team in matching black jerseys gathered behind robot 31675." fetchpriority="high">
+        <img src="onyx-team.jpg" width="1600" height="1200" alt="The ONYX team in matching black jerseys gathered behind robot 31675.">
       </figure>
     </div>
   </section>
-  <section id="members" class="container member-section" aria-labelledby="members-title">
-    <h2 id="members-title">Meet the team</h2>
-    <div class="member-grid">
-      <article class="member">
-        <p class="member-role">Hardware Design</p>
-        <h3>Taafeef Muntasir</h3>
-        <p class="member-bio">Hi, I&rsquo;m Taafeef! I like geometry, and designing parts in CAD gives me a place to use it. My favorite part of FTC is when a teammate needs a part and I get to work out the shape that will do the job.</p>
-        <p class="member-bio">Outside robotics, I love playing soccer. One day I&rsquo;d love to see a part I designed out on the field at Worlds.</p>
-      </article>
-      <article class="member">
-        <p class="member-role">Software</p>
-        <h3>Zain Qadri</h3>
-        <p class="member-bio">Hey, I&rsquo;m Zain. I write the code for when our robot drives itself and for TeleOp, when our drivers take over. The fun part is when the robot does something I definitely didn&rsquo;t ask it to do. Then I get to figure out why.</p>
-        <p class="member-bio">I&rsquo;m also into video games and basketball. I want to see our code run at Worlds.</p>
-      </article>
-      <article class="member">
-        <p class="member-role">Hardware</p>
-        <h3>Taim Ababneh</h3>
-        <p class="member-bio">Hi, my name&rsquo;s Taim! I help design parts in CAD and put them together on the robot. My favorite part is figuring out why something won&rsquo;t work. It feels good to fix it and see it move the way we wanted.</p>
-        <p class="member-bio">When I&rsquo;m home, I&rsquo;m usually playing basketball or video games. My goal for ONYX? I want to win Worlds with this team.</p>
-      </article>
+  <section id="members" class="portfolio-panel" aria-labelledby="members-heading">
+    <div class="container roster">
+      <div class="roster-index">
+        <h2 id="members-heading">Meet the team</h2>
+        <div class="member-picker" hidden>
+          <label for="member-select">Choose a member</label>
+          <select id="member-select"></select>
+        </div>
+      </div>
+      <div class="deck-view">
+        <div class="member-stack">
+          <article class="member">
+            <div class="member-mark" aria-hidden="true"><img src="onyx-kit-mark.png" alt="" width="80" height="80"></div>
+            <div class="member-copy">
+              <p class="member-role">Mentorship</p>
+              <h3>Team coach</h3>
+            </div>
+          </article>
+          <article class="member">
+            <div class="member-mark" aria-hidden="true">I</div>
+            <div class="member-copy">
+              <p class="member-role">Team captain</p>
+              <h3>Ibrahim</h3>
+            </div>
+          </article>
+          <article class="member">
+            <div class="member-mark" aria-hidden="true">TM</div>
+            <div class="member-copy">
+              <p class="member-role">Hardware Design</p>
+              <h3>Taafeef Muntasir</h3>
+              <p class="member-bio">Hi, I&rsquo;m Taafeef! I use CAD to turn a teammate&rsquo;s idea into a part we can actually put on the robot.</p>
+              <details class="bio-more"><summary>More about me</summary>
+                <p>I like geometry and soccer. My favorite part of FTC is designing a part that solves a problem for the team.</p>
+                <p><strong>What is my goal for team ONYX?</strong><br>I&rsquo;d love to see one of my designs on the field at Worlds.</p>
+              </details>
+            </div>
+          </article>
+          <article class="member">
+            <div class="member-mark" aria-hidden="true">ZQ</div>
+            <div class="member-copy">
+              <p class="member-role">Software</p>
+              <h3>Zain Qadri</h3>
+              <p class="member-bio">Hey, I&rsquo;m Zain. I write our autonomous and TeleOp code. When the robot ignores the plan, I get to figure out why.</p>
+              <details class="bio-more"><summary>More about me</summary>
+                <p>Outside robotics I&rsquo;m into video games and basketball.</p>
+                <p><strong>What is my goal for team ONYX?</strong><br>I want to see our code run at Worlds.</p>
+              </details>
+            </div>
+          </article>
+          <article class="member">
+            <div class="member-mark" aria-hidden="true">TA</div>
+            <div class="member-copy">
+              <p class="member-role">Hardware</p>
+              <h3>Taim Ababneh</h3>
+              <p class="member-bio">Hi, I&rsquo;m Taim! I help design parts in CAD and assemble them on the robot. I like tracking down what went wrong and fixing it.</p>
+              <details class="bio-more"><summary>More about me</summary>
+                <p>I play basketball and video games outside practice.</p>
+                <p><strong>What is my goal for team ONYX?</strong><br>I want to win Worlds with our team.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+        <div class="member-controls" hidden>
+          <button type="button" class="arrow" aria-label="Previous member">&larr;</button>
+          <span class="member-position" role="status" aria-atomic="true"></span>
+          <button type="button" class="arrow" aria-label="Next member">&rarr;</button>
+        </div>
+      </div>
     </div>
   </section>
-  <section id="team-photos" class="photos" aria-labelledby="gallery-heading">
+  <section id="team-photos" class="photos portfolio-panel" aria-labelledby="gallery-heading">
     <div class="container gallery" role="region" aria-label="Practice photo gallery" tabindex="0">
       <div class="gallery-copy">
         <h2 id="gallery-heading">Practice photos</h2>
