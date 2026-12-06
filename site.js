@@ -39,7 +39,7 @@ window.addEventListener("resize", measurePage);
 window.addEventListener("pageshow", measurePage);
 if ("ResizeObserver" in window) {
   const layout = new ResizeObserver(measurePage);
-  [header, document.querySelector("main"), ...destinations, document.querySelector("footer")].forEach(element => layout.observe(element));
+  [header, document.querySelector("main"), ...destinations].forEach(element => layout.observe(element));
 }
 measurePage();
 
