@@ -1,17 +1,18 @@
 :root {
-  --ink: #111b24;
-  --muted: #475966;
-  --blue: #11658f;
-  --sky: #8cd4fa;
-  --line: #cad8df;
+  --ink: #192c32;
+  --muted: #475c62;
+  --blue: #245f6b;
+  --sky: #b6dfdc;
+  --line: #cedbd8;
   --white: #fff;
-  --ice: #f2f7fa;
+  --ice: #edf3ef;
+  --paper: #f7f7f1;
   color-scheme: light;
   font: 100%/1.5 Inter, "Segoe UI", Arial, sans-serif;
   scroll-padding-top: 76px;
 }
 * { box-sizing: border-box; }
-body { margin: 0; color: var(--ink); background: #fafafa; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
 h1,h2,h3,p,dl,dd,ul { margin: 0; }
 a { color: var(--blue); text-underline-offset: .24em; }
 button,a { font: inherit; }
@@ -138,7 +139,7 @@ details > p { margin-bottom:.85rem; }
 .story-progress {display:flex;gap:4px;flex-shrink:0;margin-top:.65em}
 .story-progress i {width:20px;height:3px;background:var(--line)}
 .story-progress i.active {background:var(--blue)}
-.home-sequence {position:relative;background:#fafafa}
+.home-sequence {position:relative;background:var(--paper)}
 .home-pin {background:inherit}
 .hero {align-items:start;row-gap:clamp(22px,3vw,36px)}
 .home-story {grid-area:1 / 2 / span 2;align-self:start}
@@ -206,4 +207,54 @@ details > p { margin-bottom:.85rem; }
 @media(max-height:640px),(prefers-reduced-motion:reduce) {
   .story-enabled {padding-bottom:0}
   .story-enabled .home-pin {position:static}
+}
+
+.home-story { width: min(100%, 490px); justify-self: end; }
+.story-frames { aspect-ratio: 1.43; background: #e5ece8; }
+.story-frames img, .story-frames img:first-child { object-fit: scale-down; background: #e5ece8; }
+.donate:hover { background: #d2ede8; }
+.primary:hover { background: #174853; }
+.portfolio-cover { background: var(--ice); border-bottom: 1px solid var(--line); }
+.cover-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .76fr) minmax(0, 1.24fr);
+  gap: clamp(24px, 5vw, 76px);
+  align-items: center;
+  padding-block: clamp(30px, 4.4vw, 62px);
+}
+.cover-copy .kicker { font-size: .8rem; letter-spacing: .045em; }
+.cover-copy h1 { font-size: clamp(3.5rem, 7.4vw, 6.9rem); }
+.cover-copy h1 span { display: block; }
+.cover-location { color: var(--muted); font-size: 1.1rem; }
+.cover-links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 1.65rem; }
+.cover-links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; }
+.team-portrait {
+  margin: 0; padding: clamp(5px, .6vw, 9px);
+  background: #fff; border: 1px solid #c8d3ce; border-radius: 9px;
+  box-shadow: 0 8px 26px #263b3110;
+}
+.team-portrait img { width: 100%; height: auto; border-radius: 4px; }
+.member-section { padding-block: clamp(34px, 5vw, 68px); }
+.member-section h2, .portfolio-page .gallery h2 { font-size: clamp(1.85rem, 3vw, 2.6rem); }
+.member-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 22px; }
+.member { padding: clamp(22px, 2.8vw, 34px); border: 1px solid var(--line); border-radius: 10px; }
+.member.hardware { background: #edf3ef; }
+.member.software { background: #eaf1f6; }
+.member-role { color: #425d57; font-size: .86rem; font-weight: 700; }
+.software .member-role { color: #405d72; }
+.member h3 { margin: .45rem 0 .85rem; font-size: clamp(1.55rem, 2.45vw, 2.15rem); }
+.member-bio { color: #34494f; line-height: 1.65; max-width: 58ch; }
+.portfolio-page .photos { background: #e7eeec; color: var(--ink); border-top: 1px solid var(--line); }
+.portfolio-page #photo-caption, .portfolio-page #photo-error { color: var(--muted); }
+.portfolio-page .position { color: var(--blue); }
+.portfolio-page .thumbs button[aria-current], .portfolio-page .thumbs button:focus-visible { border-color: var(--blue); }
+.portfolio-page .arrow { background: #fff; color: var(--ink); border: 1px solid #9fafa9; }
+.portfolio-page .arrow:hover { color: #fff; background: var(--blue); }
+@media (max-width: 760px) {
+  .cover-layout { grid-template-columns: 1fr; gap: 16px; }
+  .cover-copy h1 { font-size: clamp(2.85rem, 9.5vw, 4.75rem); }
+  .cover-copy h1 span { display: inline; }
+  .cover-location { font-size: 1rem; }
+  .cover-links { margin-top: .5rem; }
+  .member-grid { grid-template-columns: 1fr; gap: 12px; }
 }

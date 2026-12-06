@@ -1,9 +1,10 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Team photos | ONYX Robotics</title><link rel="canonical" href="index.html#team-photos">
+<title>Team portfolio | ONYX Robotics</title><link rel="canonical" href="portfolio.html">
 <script>
-const anchors = {"#schedule":"schedule","#intake":"intake","#support":"support","#history-heading":"rookie-season","#rookie-season":"rookie-season","#team-photos":"team-photos","#pit-thoughts":"team-photos"};
-location.replace("index.html#" + (anchors[location.hash] || "team-photos"));
+const anchors = {"#schedule":"schedule","#intake":"intake","#support":"support","#history-heading":"rookie-season","#rookie-season":"rookie-season","#team-photos":"","#pit-thoughts":""};
+const section = anchors[location.hash];
+location.replace(section ? "index.html#" + section : (["#team-photos", "#pit-thoughts"].includes(location.hash) ? "portfolio.html#team-photos" : "portfolio.html"));
 </script>
-<noscript><meta http-equiv="refresh" content="0;url=index.html#team-photos"></noscript></head>
-<body><a href="index.html#team-photos">Team photos at ONYX Robotics</a></body></html>
+<noscript><meta http-equiv="refresh" content="0;url=portfolio.html"></noscript></head>
+<body><a href="portfolio.html">Team portfolio at ONYX Robotics</a></body></html>

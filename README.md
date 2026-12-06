@@ -1,5 +1,5 @@
-# ONYX · FTC Team 31675
+# ONYX Robotics · FTC Team 31675
 
-[Team website](https://taimababneh.github.io/onyx-31675/)
+[Website](https://taimababneh.github.io/onyx-31675/) · [Team portfolio](https://taimababneh.github.io/onyx-31675/portfolio.html)
 
-The scrolling homepage contains Home, Team photos, Season and the contact footer. The previous page URLs redirect to those sections. GitHub Pages serves the root of `main` without a build step.
+GitHub Pages publishes the root of `main`. Edit `index.html` for the homepage, season and sponsors. Edit `portfolio.html` for member bios, the team portrait and practice photos. The two homepage scroll photos are maintained separately.
