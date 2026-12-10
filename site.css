@@ -49,6 +49,7 @@ nav a[aria-current]::after, nav a:focus-visible::after { transform: scaleX(1); }
 .field-cover { background: linear-gradient(120deg, #101a25 18%, #1d3340); color: white; }
 .field-layout { width: min(1440px, 92%); display: grid; grid-template-columns: minmax(0,.69fr) minmax(0,1.31fr); align-items: center; gap: clamp(20px,3vw,52px); padding-block: clamp(28px,4.4vw,74px); }
 .field-art { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 12px; }
+.field-photo { display: block; min-width: 0; border-radius: 12px; cursor: zoom-in; }
 .hero-eyebrow { display: flex; align-items: center; gap: .8rem; color: #cee4ed; }
 .hero-eyebrow::before { content: ""; width: 29px; height: 2px; background: #96cadd; }
 .field-copy h1 { width: fit-content; margin: .16em 0 .17em; color: #fff; font: 900 clamp(4.4rem, 9vw, 8.7rem)/.85 "Arial Black", "Segoe UI", sans-serif; letter-spacing: -.085em; }
@@ -159,7 +160,7 @@ summary { padding: .8rem 0; font-weight: 650; }
 }
 @media (max-width: 760px) {
   .field-layout { grid-template-columns: 1fr; gap: 24px; padding-block: 20px 32px; }
-  .field-art { grid-row: 1; }
+  .field-photo { grid-row: 1; }
   .mission-statement { grid-template-columns: 1fr; gap: 12px; }
   .profile { grid-template-columns: auto 1fr; align-items: center; }
   .member-copy { grid-column: 1 / -1; max-width: none; }
