@@ -136,6 +136,7 @@ summary { padding: .8rem 0; font-weight: 650; }
 .member-role { font-size: .7rem; }
 .member h2 { margin: .18em 0 0; font-size: clamp(1.32rem,2.5vw,2rem); line-height: 1.15; }
 .profile-list { display: grid; gap: 12px; }
+.member-portrait { width: clamp(82px, 12vw, 132px); height: auto; border-radius: 10px; }
 .profile {
   display: grid; grid-template-columns: auto minmax(150px,.63fr) minmax(0,1.5fr);
   gap: clamp(14px,2vw,26px); align-items: start; padding: clamp(18px,2.5vw,32px);
