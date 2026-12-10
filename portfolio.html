@@ -7,8 +7,8 @@
   <title>Team Portfolio | ONYX Robotics</title>
   <meta name="description" content="Meet the students behind FTC Team 31675 and see ONYX Robotics at practice.">
   <link rel="icon" href="onyx-kit-mark.png">
-  <link rel="stylesheet" href="site.css?v=roster1">
-  <script defer src="portfolio-tabs.js?v=1"></script>
+  <link rel="stylesheet" href="site.css?v=team-scroll2">
+  <script defer src="navigation.js?v=1"></script>
   <script defer src="portfolio-gallery.js?v=1"></script>
 </head>
 <body class="portfolio-page">
@@ -16,105 +16,48 @@
 <header class="masthead">
   <div class="container header-inner">
     <a class="brand" href="index.html#home" aria-label="ONYX Robotics home"><img src="onyx-kit-mark.png" width="36" height="36" alt="">ONYX</a>
-    <nav aria-label="Main navigation">
+    <button class="menu-toggle" type="button" aria-controls="site-links" aria-expanded="false" hidden>Menu <span aria-hidden="true"></span></button>
+    <nav id="site-links" aria-label="Main navigation">
       <a href="index.html#home">Home</a><a href="portfolio.html" aria-current="page" aria-label="Team portfolio">Portfolio</a><a href="index.html#season">Season</a><a href="index.html#sponsors">Sponsors</a>
     </nav>
     <a class="donate" href="https://www.zeffy.com/en-US/donation-form/donate-to-icbc-robotica">Donate</a>
   </div>
 </header>
 <main id="main">
-  <div class="container portfolio-head">
-    <p class="eyebrow">ONYX &middot; FTC 31675</p>
-    <h1>Team portfolio</h1>
-    <div class="portfolio-tabs" aria-label="Team portfolio sections">
-      <a href="#about">About the team</a>
-      <a href="#members">Meet the team</a>
-      <a href="#team-photos">Practice photos</a>
+  <section id="members" class="roster container" aria-labelledby="members-heading">
+    <header class="roster-heading">
+      <div><p class="eyebrow">Team portfolio</p><h1 id="members-heading">Meet the team</h1></div>
+      <a class="gallery-link" href="#team-photos">Practice photos <span aria-hidden="true">&darr;</span></a>
+    </header>
+    <div class="leadership">
+        <article class="member leader">
+          <div class="member-mark" aria-hidden="true"><img src="onyx-kit-mark.png" alt="" width="36" height="36"></div>
+          <div><p class="member-role">Mentorship</p><h2>Team coach</h2></div>
+        </article>
+        <article class="member leader">
+          <div class="member-mark" aria-hidden="true">I</div>
+          <div><p class="member-role">Team captain</p><h2>Ibrahim</h2></div>
+        </article>
     </div>
-  </div>
-  <section id="about" class="portfolio-panel" aria-labelledby="about-heading">
-    <div class="container about-layout">
-      <div>
-        <h2 id="about-heading">About the team</h2>
-        <p>We are a FIRST Tech Challenge (FTC) robotics team based in Cedar Park, Texas, made up of ten dedicated students who share a passion for innovation, engineering, and technology. Our team works together to design, build, and program competitive robots while developing valuable skills in problem-solving, teamwork, creativity, and leadership.</p>
-        <p>Beyond the competition field, we strive to inspire our community, promote STEM education, and encourage the next generation of innovators. Through collaboration, perseverance, and a commitment to continuous learning, we aim to turn creative ideas into reality and make a positive impact through robotics.</p>
-      </div>
-      <figure class="team-portrait">
-        <img src="onyx-team.jpg" width="1600" height="1200" alt="The ONYX team in matching black jerseys gathered behind robot 31675.">
-      </figure>
-    </div>
-  </section>
-  <section id="members" class="portfolio-panel" aria-labelledby="members-heading">
-    <div class="container roster">
-      <div class="roster-index">
-        <h2 id="members-heading">Meet the team</h2>
-        <div class="member-picker" hidden>
-          <label for="member-select">Choose a member</label>
-          <select id="member-select"></select>
-        </div>
-      </div>
-      <div class="deck-view">
-        <div class="member-stack">
-          <article class="member">
-            <div class="member-mark" aria-hidden="true"><img src="onyx-kit-mark.png" alt="" width="80" height="80"></div>
-            <div class="member-copy">
-              <p class="member-role">Mentorship</p>
-              <h3>Team coach</h3>
-            </div>
-          </article>
-          <article class="member">
-            <div class="member-mark" aria-hidden="true">I</div>
-            <div class="member-copy">
-              <p class="member-role">Team captain</p>
-              <h3>Ibrahim</h3>
-            </div>
-          </article>
-          <article class="member">
-            <div class="member-mark" aria-hidden="true">TM</div>
-            <div class="member-copy">
-              <p class="member-role">Hardware Design</p>
-              <h3>Taafeef Muntasir</h3>
-              <p class="member-bio">Hi, I&rsquo;m Taafeef! I use CAD to turn a teammate&rsquo;s idea into a part we can actually put on the robot.</p>
-              <details class="bio-more"><summary>More about me</summary>
-                <p>I like geometry and soccer. My favorite part of FTC is designing a part that solves a problem for the team.</p>
-                <p><strong>What is my goal for team ONYX?</strong><br>I&rsquo;d love to see one of my designs on the field at Worlds.</p>
-              </details>
-            </div>
-          </article>
-          <article class="member">
-            <div class="member-mark" aria-hidden="true">ZQ</div>
-            <div class="member-copy">
-              <p class="member-role">Software</p>
-              <h3>Zain Qadri</h3>
-              <p class="member-bio">Hey, I&rsquo;m Zain. I write our autonomous and TeleOp code. When the robot ignores the plan, I get to figure out why.</p>
-              <details class="bio-more"><summary>More about me</summary>
-                <p>Outside robotics I&rsquo;m into video games and basketball.</p>
-                <p><strong>What is my goal for team ONYX?</strong><br>I want to see our code run at Worlds.</p>
-              </details>
-            </div>
-          </article>
-          <article class="member">
-            <div class="member-mark" aria-hidden="true">TA</div>
-            <div class="member-copy">
-              <p class="member-role">Hardware</p>
-              <h3>Taim Ababneh</h3>
-              <p class="member-bio">Hi, I&rsquo;m Taim! I help design parts in CAD and assemble them on the robot. I like tracking down what went wrong and fixing it.</p>
-              <details class="bio-more"><summary>More about me</summary>
-                <p>I play basketball and video games outside practice.</p>
-                <p><strong>What is my goal for team ONYX?</strong><br>I want to win Worlds with our team.</p>
-              </details>
-            </div>
-          </article>
-        </div>
-        <div class="member-controls" hidden>
-          <button type="button" class="arrow" aria-label="Previous member">&larr;</button>
-          <span class="member-position" role="status" aria-atomic="true"></span>
-          <button type="button" class="arrow" aria-label="Next member">&rarr;</button>
-        </div>
-      </div>
+    <div class="profile-list">
+        <article class="member profile">
+          <div class="member-mark" aria-hidden="true">TM</div>
+          <div class="member-name"><p class="member-role">Hardware design</p><h2>Taafeef Muntasir</h2></div>
+          <div class="member-copy"><p>Hi, I&rsquo;m Taafeef! I like geometry and soccer. At practice, I use CAD to turn a teammate&rsquo;s idea into a part we can actually put on the robot.</p><p class="goal"><strong>What is my goal for team ONYX?</strong> I&rsquo;d love to see one of my designs on the field at Worlds.</p></div>
+        </article>
+        <article class="member profile">
+          <div class="member-mark" aria-hidden="true">ZQ</div>
+          <div class="member-name"><p class="member-role">Software</p><h2>Zain Qadri</h2></div>
+          <div class="member-copy"><p>Hey, I&rsquo;m Zain. I write our autonomous and TeleOp code. When the robot does something I definitely didn&rsquo;t ask it to do, I get to figure out why. Outside practice, I play video games and basketball.</p><p class="goal"><strong>What is my goal for team ONYX?</strong> I want to see our code run at Worlds.</p></div>
+        </article>
+        <article class="member profile">
+          <div class="member-mark" aria-hidden="true">TA</div>
+          <div class="member-name"><p class="member-role">Hardware</p><h2>Taim Ababneh</h2></div>
+          <div class="member-copy"><p>Hi, I&rsquo;m Taim! I design parts in CAD and help assemble them. My favorite part is tracking down why something won&rsquo;t move, fixing it, and trying again. I&rsquo;m also into basketball and video games.</p><p class="goal"><strong>What is my goal for team ONYX?</strong> I want to win Worlds with our team.</p></div>
+        </article>
     </div>
   </section>
-  <section id="team-photos" class="photos portfolio-panel" aria-labelledby="gallery-heading">
+  <section id="team-photos" class="photos" aria-labelledby="gallery-heading">
     <div class="container gallery" role="region" aria-label="Practice photo gallery" tabindex="0">
       <div class="gallery-copy">
         <h2 id="gallery-heading">Practice photos</h2>

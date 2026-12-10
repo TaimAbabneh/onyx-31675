@@ -9,7 +9,8 @@
   <meta property="og:title" content="ONYX Robotics | FTC Team 31675">
   <meta property="og:description" content="Practice photos, meet dates and the student robot design from Cedar Park, Texas.">
   <link rel="icon" href="onyx-kit-mark.png">
-  <link rel="stylesheet" href="site.css?v=roster1">
+  <link rel="stylesheet" href="site.css?v=team-scroll2">
+  <script defer src="navigation.js?v=1"></script>
   <script defer src="site.js?v=team3"></script>
 </head>
 <body>
@@ -17,7 +18,8 @@
 <header class="masthead">
   <div class="container header-inner">
     <a class="brand" href="#home" aria-label="ONYX Robotics home"><img src="onyx-kit-mark.png" width="36" height="36" alt="">ONYX</a>
-    <nav aria-label="Main navigation">
+    <button class="menu-toggle" type="button" aria-controls="site-links" aria-expanded="false" hidden>Menu <span aria-hidden="true"></span></button>
+    <nav id="site-links" aria-label="Main navigation">
       <a href="#home" aria-current="location">Home</a><a href="portfolio.html" aria-label="Team portfolio">Portfolio</a><a href="#season">Season</a><a href="#sponsors">Sponsors</a>
     </nav>
     <a class="donate" href="https://www.zeffy.com/en-US/donation-form/donate-to-icbc-robotica">Donate</a>
@@ -32,21 +34,26 @@
         <p class="hero-local">Islamic Center of Brushy Creek<br>Cedar Park, Texas</p>
         <div class="hero-links"><a class="button" href="portfolio.html#members">Meet the team <span aria-hidden="true">&rarr;</span></a><a class="quiet-link" href="#schedule">Match schedule <span aria-hidden="true">&darr;</span></a></div>
       </div>
-      <img class="field-art" src="onyx-team.jpg" width="1600" height="1200" alt="ONYX teammates in black team shirts stand with their robot and its blue 31675 number plate." fetchpriority="high">
+      <img class="field-art" src="onyx-team-portrait-1600.webp" srcset="onyx-team-portrait-800.webp 800w, onyx-team-portrait-1600.webp 1600w" sizes="(max-width: 760px) 92vw, (max-width: 1565px) 60vw, 920px" width="1600" height="1200" alt="ONYX teammates in black team shirts stand with their robot and its blue 31675 number plate." fetchpriority="high">
     </div>
   </section>
-  <section id="mission" class="mission" aria-labelledby="mission-heading">
+  <section id="about" aria-labelledby="about-heading">
     <div class="container mission-grid">
       <div class="mission-copy">
-        <h2 id="mission-heading">Our mission</h2>
-        <p class="mission-lead">We&rsquo;re ten students in Cedar Park, Texas, who design, build, and program robots together.</p>
-        <p>At the Islamic Center of Brushy Creek, FIRST Tech Challenge gives us a place to turn ideas into working machines. We sketch parts in CAD, assemble them, write code, and keep testing when a design needs another try. Along the way, we learn to solve problems, lead, and rely on each other.</p>
-        <p>We want younger students in our community to see what they can build, too. Sharing what we learn is part of how we bring more people into STEM.</p>
+        <h2 id="about-heading">About the team</h2>
+        <p class="mission-lead">We&rsquo;re ten students who design, build, and program robots together in Cedar Park, Texas.</p>
+        <p>We compete in FIRST Tech Challenge through the Islamic Center of Brushy Creek. At practice, a sketch becomes a CAD model, a part on the robot, and a few lines of code that make it move. Each of us works on a different piece. On the field, they all have to work together.</p>
       </div>
       <figure class="practice-print">
         <img src="practice-25.jpg" width="490" height="335" alt="Two ONYX teammates working with a laptop and motor beside the robot." decoding="async" loading="lazy">
         <figcaption>Motor testing at practice <a href="portfolio.html#team-photos">View gallery <span aria-hidden="true">&rarr;</span></a></figcaption>
       </figure>
+    </div>
+  </section>
+  <section id="mission" aria-labelledby="mission-heading">
+    <div class="container mission-statement">
+      <h2 id="mission-heading">Our mission</h2>
+      <p>We want more students in our community to see themselves as engineers. By sharing what we build, what breaks, and how we fix it, we hope to give the next student the confidence to try an idea of their own.</p>
     </div>
   </section>
   <section id="season" aria-labelledby="season-title">
@@ -100,8 +107,8 @@
     <div class="container sponsor-inner">
       <h2 id="sponsor-title">Our sponsors</h2>
       <ul class="sponsor-list">
-        <li>Layne&rsquo;s Chicken Fingers</li>
-        <li>Round Rock Pharmacy</li>
+        <li><h3>Layne&rsquo;s Chicken Fingers</h3><img src="sponsor-laynes.webp" width="410" height="138" alt="" decoding="async" loading="lazy"></li>
+        <li><h3>Round Rock Pharmacy</h3><img src="sponsor-round-rock.webp" width="510" height="93" alt="" decoding="async" loading="lazy"></li>
       </ul>
       <div class="sponsor-links">
         <a class="text-link" id="support" href="https://www.zeffy.com/en-US/donation-form/donate-to-icbc-robotica">Support ONYX <span aria-hidden="true">&nearr;</span></a>
