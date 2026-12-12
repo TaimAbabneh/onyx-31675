@@ -44,8 +44,9 @@ if ("ResizeObserver" in window) {
 measurePage();
 
 function openLinkedDetails() {
-  if (["#team-photos", "#pit-thoughts"].includes(location.hash)) {
-    location.replace("portfolio.html#team-photos");
+  const aliases = {"#team":"#members", "#pit-thoughts":"#team-photos"};
+  if (aliases[location.hash]) {
+    location.replace(aliases[location.hash]);
     return;
   }
   const target = document.getElementById(location.hash.slice(1));

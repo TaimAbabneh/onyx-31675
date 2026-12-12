@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#121b26">
-  <title>Team Portfolio | ONYX Robotics</title>
-  <meta name="description" content="Meet the students behind FTC Team 31675 and see ONYX Robotics at practice.">
+  <title>Engineering Portfolio | ONYX Robotics #31675</title>
+  <meta name="description" content="Explore the ONYX 2026–27 BIOBUZZ engineering portfolio, from our pollen intake design to match results in the Central Austin Robotics League.">
   <link rel="icon" href="onyx-kit-mark.png">
-  <link rel="stylesheet" href="site.css?v=member-photo">
-  <script defer src="navigation.js?v=1"></script>
-  <script defer src="portfolio-gallery.js?v=1"></script>
+  <link rel="stylesheet" href="site.css?v=onyx26">
+  <link rel="stylesheet" href="portfolio.css?v=onyx26">
+  <script defer src="navigation.js?v=onyx26"></script>
 </head>
 <body class="portfolio-page">
 <a class="skip" href="#main">Skip to content</a>
@@ -18,82 +18,420 @@
     <a class="brand" href="index.html#home" aria-label="ONYX Robotics home"><img src="onyx-kit-mark.png" width="36" height="36" alt="">ONYX</a>
     <button class="menu-toggle" type="button" aria-controls="site-links" aria-expanded="false" hidden>Menu <span aria-hidden="true"></span></button>
     <nav id="site-links" aria-label="Main navigation">
-      <a href="index.html#home">Home</a><a href="portfolio.html" aria-current="page" aria-label="Team portfolio">Portfolio</a><a href="index.html#season">Season</a><a href="index.html#sponsors">Sponsors</a>
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#members">Team</a>
+      <a href="index.html#season">Season</a>
+      <a href="index.html#sponsors">Sponsors</a>
+      <a href="portfolio.html" aria-current="page">Portfolio</a>
     </nav>
-    <a class="donate" href="https://www.zeffy.com/en-US/donation-form/donate-to-icbc-robotica">Donate</a>
+    <a class="donate" href="index.html#support">Donate</a>
   </div>
 </header>
-<main id="main">
-  <section id="members" class="roster container" aria-labelledby="members-heading">
-    <header class="roster-heading">
-      <div><p class="eyebrow">Team portfolio</p><h1 id="members-heading">Meet the team</h1></div>
-      <a class="gallery-link" href="#team-photos">Practice photos <span aria-hidden="true">&darr;</span></a>
-    </header>
-    <div class="leadership">
-        <article class="member leader">
-          <div class="member-mark" aria-hidden="true"><img src="onyx-kit-mark.png" alt="" width="36" height="36"></div>
-          <div><p class="member-role">Mentorship</p><h2>Team coach</h2></div>
-        </article>
-        <article class="member leader">
-          <div class="member-mark" aria-hidden="true">I</div>
-          <div><p class="member-role">Team captain</p><h2>Ibrahim</h2></div>
-        </article>
+<main id="main" class="container book">
+  <aside aria-label="Portfolio navigation">
+    <div class="book-tools">
+      <a class="pdf-download" href="ONYX-31675-Portfolio.pdf" download>
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+        Download PDF
+      </a>
+      <details class="contents" open>
+        <summary>Contents</summary>
+        <div class="contents-list">
+        <a href="#cover"><span>01</span>Cover</a>
+        <a href="#overview"><span>02</span>Overview</a>
+        <a href="#community"><span>03</span>Community</a>
+        <a href="#workshop"><span>04</span>Learning CAD</a>
+        <a href="#mentoring"><span>05</span>Mentoring</a>
+        <a href="#funding"><span>06</span>Sponsorship</a>
+        <a href="#process"><span>07</span>Design process</a>
+        <a href="#pollen-intake"><span>08</span>Intake overview</a>
+        <a href="#performance"><span>09</span>Performance</a>
+        <a href="#ramp"><span>10</span>Ramp geometry</a>
+        <a href="#drive"><span>11</span>Wheel assembly</a>
+        <a href="#storage"><span>12</span>Storage and testing</a>
+        <a href="#autonomous"><span>13</span>Autonomous</a>
+        <a href="#teleop"><span>14</span>TeleOp</a>
+        <a href="#competition"><span>15</span>Match results</a>
+        </div>
+      </details>
     </div>
-    <div class="profile-list">
-        <article class="member profile">
-          <div class="member-mark" aria-hidden="true">TM</div>
-          <div class="member-name"><p class="member-role">Hardware design</p><h2>Taafeef Muntasir</h2></div>
-          <div class="member-copy"><p>Hi, I&rsquo;m Taafeef! I like geometry and soccer. At practice, I use CAD to turn a teammate&rsquo;s idea into a part we can actually put on the robot.</p><p class="goal"><strong>What is my goal for team ONYX?</strong> I&rsquo;d love to see one of my designs on the field at Worlds.</p></div>
-        </article>
-        <article class="member profile" id="zain-qadri">
-          <img class="member-portrait" src="zain-qadri.webp" width="360" height="450" alt="Zain Qadri" loading="lazy" decoding="async">
-          <div class="member-name"><p class="member-role">Software</p><h2>Zain Qadri</h2></div>
-          <div class="member-copy"><p>Hey, I&rsquo;m Zain. I write our autonomous and TeleOp code. When the robot does something I definitely didn&rsquo;t ask it to do, I get to figure out why. Outside practice, I play video games and basketball.</p><p class="goal"><strong>What is my goal for team ONYX?</strong> I want to see our code run at Worlds.</p></div>
-        </article>
-        <article class="member profile">
-          <div class="member-mark" aria-hidden="true">TA</div>
-          <div class="member-name"><p class="member-role">Hardware</p><h2>Taim Ababneh</h2></div>
-          <div class="member-copy"><p>Hi, I&rsquo;m Taim! I design parts in CAD and help assemble them. My favorite part is tracking down why something won&rsquo;t move, fixing it, and trying again. I&rsquo;m also into basketball and video games.</p><p class="goal"><strong>What is my goal for team ONYX?</strong> I want to win Worlds with our team.</p></div>
-        </article>
-    </div>
-  </section>
-  <section id="team-photos" class="photos" aria-labelledby="gallery-heading">
-    <div class="container gallery" role="region" aria-label="Practice photo gallery" tabindex="0">
-      <div class="gallery-copy">
-        <h2 id="gallery-heading">Practice photos</h2>
-        <div class="current-photo" aria-live="polite" aria-atomic="true">
-          <p class="position">Photo <span id="photo-position">1</span> of 16</p>
-          <p id="photo-error" role="status" hidden></p>
-          <p id="photo-caption">Four teammates work together on the chassis at floor level.</p>
+  </aside>
+  <div class="sheets">
+    <article class="folio" id="cover" aria-labelledby="heading-1">
+      <div class="folio-meta"><span>FTC 31675 &nbsp; / &nbsp; ONYX Robotics</span><span>01 / 15</span></div>
+      <header>
+        <h1 id="heading-1">Engineering portfolio</h1>
+        <p class="intro">BIOBUZZ &nbsp; · &nbsp; 2026–27 season</p>
+      </header>
+      <figure class="cover-image"><img src="onyx-team-portrait-1120.webp?v=full-frame" srcset="onyx-team-portrait-800.webp?v=full-frame 800w, onyx-team-portrait-1120.webp?v=full-frame 1120w, onyx-team-portrait-1600.webp?v=full-frame 1600w" sizes="(max-width: 860px) 95vw, 760px" width="1120" height="840" alt="The ONYX Robotics team with robot 31675 in the workshop." fetchpriority="high"></figure>
+      <div class="signature"><img src="onyx-kit-mark.png" width="54" height="54" alt=""><div><strong>ONYX Robotics</strong><p>Islamic Center of Brushy Creek · Cedar Park, Texas</p></div></div>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 01</span></div>
+    </article>
+    <article class="folio" id="overview" aria-labelledby="heading-2">
+      <div class="folio-meta"><span>Team</span><span>02 / 15</span></div>
+      <header>
+        <h2 id="heading-2">Ten students, one robot</h2>
+        <p class="intro">We’re ONYX, FIRST Tech Challenge team 31675. We design parts, assemble the robot and write the code that makes it move.</p>
+      </header>
+      <dl class="directory">
+        <div><dt>Team coach</dt><dd>Mentorship</dd></div>
+        <div><dt>Ibrahim</dt><dd>Team captain</dd></div>
+        <div><dt>Taafeef Muntasir</dt><dd>Hardware design and CAD</dd></div>
+        <div><dt>Zain Qadri</dt><dd>Autonomous and TeleOp software</dd></div>
+        <div><dt>Taim Ababneh</dt><dd>CAD and hardware assembly</dd></div>
+      </dl>
+      <div class="chapters"><h3>Inside the portfolio</h3>
+        <a href="#community"><span>03–06</span>Community, mentoring and sponsors</a>
+        <a href="#process"><span>07–09</span>Design process and performance</a>
+        <a href="#ramp"><span>10–12</span>Intake components and test plan</a>
+        <a href="#autonomous"><span>13–15</span>Software and competition results</a>
+      </div>
+      <p class="credit">Read the student bios and see our <a href="index.html#members">team at practice</a>.</p>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 02</span></div>
+    </article>
+    <article class="folio" id="community" aria-labelledby="heading-3">
+      <div class="folio-meta"><span>Outreach</span><span>03 / 15</span></div>
+      <header>
+        <h2 id="heading-3">Robotics at our mosque</h2>
+        <p class="intro">Our team meets through the Islamic Center of Brushy Creek in Cedar Park, Texas. For ten of us, the mosque is also a place to learn engineering.</p>
+      </header>
+      <div class="pair">
+        <figure class="practice"><img src="practice-27.jpg" width="482" height="340" alt="Four teammates work together on the chassis at floor level." loading="lazy" decoding="async"><figcaption>Assembling the chassis on the practice field.</figcaption></figure>
+        <figure class="practice"><img src="practice-08.jpg" width="482" height="341" alt="A standing teammate holds a yellow part while another works on a laptop." loading="lazy" decoding="async"><figcaption>The team reviews a part together at the workbench.</figcaption></figure>
+      </div>
+      <div class="points">
+          <div><h3>Our first season</h3><p>We competed as ICBC-Qur’antum Mechanics in DECODE. In March 2026, we finished third out of 24 teams in the Aero Division qualifying rounds at the Central Texas Regional Championship.</p></div>
+          <div><h3>Our second season</h3><p>We kept the team number 31675 and took the name ONYX. For BIOBUZZ, we’re working on a way to collect pollen balls and keep them in the robot as it moves.</p></div>
+        </div>
+      <div class="note"><h3>Our mission</h3><p>We want younger students to see where they can start. A sketch, a few lines of code or an observation about a ball that keeps rolling out can change the robot we put on the field.</p></div>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 03</span></div>
+    </article>
+    <article class="folio" id="workshop" aria-labelledby="heading-4">
+      <div class="folio-meta"><span>Outreach</span><span>04 / 15</span></div>
+      <header>
+        <h2 id="heading-4">Learning CAD through a real problem</h2>
+        <p class="intro">How do we pick up a ball from the floor and keep it from rolling back out? Taim used this question for his Onshape intake project.</p>
+      </header>
+      <div class="pair portrait">
+        <figure class="practice"><img src="practice-26.jpg" width="353" height="451" alt="A teammate fits a part to a black metal mechanism at the workbench." loading="lazy" decoding="async"><figcaption>Fitting a mechanism together at the workbench.</figcaption></figure>
+        <div class="points">
+          <div><h3>Sketch the path</h3><p>Start with a side view. Draw the ball on the floor, then draw where it should end up. The change in height tells us where a ramp could help.</p></div>
+          <div><h3>Model the moving parts</h3><p>In Onshape, place the wheels above the ramp. The gap between the ramp and each wheel determines whether the wheel can grip the ball.</p></div>
+          <div><h3>Explain the design</h3><p>Taim’s presentation traced the ball from the ramp to the storage box. That made it possible to discuss each part in terms of what it does.</p></div>
         </div>
       </div>
-      <div class="photo-stage">
-        <button class="arrow previous" type="button" aria-label="Previous photo" aria-controls="team-photos-track" hidden>←</button>
-        <div class="paper">
-          <ul id="team-photos-track" class="slides" aria-label="Practice photos" tabindex="0">
-                <li><img src="practice-27.jpg" width="482" height="340" alt="Four teammates work together on the chassis at floor level." loading="lazy" decoding="async"></li>
-                <li><img src="practice-01.jpg" width="463" height="340" alt="The team watches its robot on the practice field." loading="lazy" decoding="async"></li>
-                <li><img src="practice-26.jpg" width="353" height="451" alt="A teammate fits a part to a black metal mechanism at the workbench." loading="lazy" decoding="async"></li>
-                <li><img src="practice-21.jpg" width="488" height="341" alt="Two teammates sit beside the robot under the red and blue baskets." loading="lazy" decoding="async"></li>
-                <li><img src="practice-25.jpg" width="490" height="335" alt="Two teammates test a motor with a laptop beside the robot." loading="lazy" decoding="async"></li>
-                <li><img src="practice-18.jpg" width="447" height="332" alt="A mentor holds a mechanism beside the student at the laptop." loading="lazy" decoding="async"></li>
-                <li><img src="practice-24.jpg" width="489" height="340" alt="A teammate kneels over the chassis holding a wired mechanism." loading="lazy" decoding="async"></li>
-                <li><img src="practice-08.jpg" width="482" height="341" alt="A standing teammate holds a yellow part while another works on a laptop." loading="lazy" decoding="async"></li>
-                <li><img src="practice-20.jpg" width="447" height="338" alt="A teammate points across the field beside an open laptop." loading="lazy" decoding="async"></li>
-                <li><img src="practice-19.jpg" width="481" height="341" alt="Four teammates sit on the practice field near a scoring target." loading="lazy" decoding="async"></li>
-                <li><img src="practice-03.jpg" width="477" height="341" alt="A student types on a laptop in the workshop circle." loading="lazy" decoding="async"></li>
-                <li><img src="practice-16.jpg" width="481" height="311" alt="A mentor holds a yellow game piece next to the robot." loading="lazy" decoding="async"></li>
-                <li><img src="practice-23.jpg" width="447" height="258" alt="The group leans in to look at the chassis on the field." loading="lazy" decoding="async"></li>
-                <li><img src="practice-11.jpg" width="480" height="340" alt="A teammate holds up a yellow game piece." loading="lazy" decoding="async"></li>
-                <li><img src="practice-15.jpg" width="484" height="335" alt="The team gathers around the chassis and a roll of tape." loading="lazy" decoding="async"></li>
-                <li><img src="practice-04.jpg" width="481" height="340" alt="The team sits together between the workshop benches." loading="lazy" decoding="async"></li>
-          </ul>
-        </div>
-        <button class="arrow next" type="button" aria-label="Next photo" aria-controls="team-photos-track" hidden>→</button>
+      <div class="note"><h3>A demonstration for new students</h3><p>Try rolling a ball up a small ramp by hand. Where does it stop? Add a wheel above the ramp, turn it slowly and watch what happens when the ball reaches it.</p></div>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 04</span></div>
+    </article>
+    <article class="folio" id="mentoring" aria-labelledby="heading-5">
+      <div class="folio-meta"><span>Outreach</span><span>05 / 15</span></div>
+      <header>
+        <h2 id="heading-5">Working with our mentors</h2>
+        <p class="intro">A motor that spins at the workbench can behave differently once a ball presses against it. That gives hardware and software students a problem to solve together.</p>
+      </header>
+      <div class="pair">
+        <figure class="practice"><img src="practice-18.jpg" width="447" height="332" alt="A mentor holds a mechanism beside the student at the laptop." loading="lazy" decoding="async"><figcaption>A mentor and a student inspect a mechanism beside the robot.</figcaption></figure>
+        <figure class="practice"><img src="practice-25.jpg" width="490" height="335" alt="Two teammates test a motor with a laptop beside the robot." loading="lazy" decoding="async"><figcaption>Testing a motor from a laptop on the practice field.</figcaption></figure>
       </div>
-      <div class="thumbs" aria-label="Choose a practice photo" role="group" hidden></div>
-    </div>
-  </section>
+      <div class="points">
+          <div><h3>Hardware</h3><p>Taafeef turns ideas into CAD models. Taim helps fit the parts to the robot and finds out what stops a mechanism from moving freely.</p></div>
+          <div><h3>Software</h3><p>Zain writes the routines that run before the drivers take control and the code that responds to them during TeleOp.</p></div>
+        </div>
+      <div class="note"><h3>A useful question at practice</h3><p>Does the motor still turn when the ball reaches the wheel? Watching the contact point helps us decide whether to check the motor command or adjust the spacing.</p></div>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 05</span></div>
+    </article>
+    <article class="folio" id="funding" aria-labelledby="heading-6">
+      <div class="folio-meta"><span>Outreach</span><span>06 / 15</span></div>
+      <header>
+        <h2 id="heading-6">Community support</h2>
+        <p class="intro">Local sponsors and our mosque community help us pay for motors, wheels and spare parts. We also reach out to businesses beyond the practice room.</p>
+      </header>
+      <div class="supporters"><figure><img src="sponsor-laynes.webp" width="410" height="138" loading="lazy" alt="Layne’s Chicken Fingers"></figure><figure><img src="sponsor-round-rock.webp" width="510" height="93" loading="lazy" alt="Round Rock Pharmacy"></figure></div>
+      <dl class="figures">
+        <div><dt>Sponsorship requests submitted</dt><dd>200</dd></div>
+        <div><dt>Rounds of outreach</dt><dd>2</dd></div>
+        <div><dt>Organizations per round</dt><dd>100</dd></div>
+      </dl>
+      <div class="points">
+          <div><h3>Who we contacted</h3><p>Our two outreach lists included engineering firms, machine shops, product designers, law firms and community businesses. We submitted 100 requests in each round on December 9, 2026.</p></div>
+          <div><h3>What support buys</h3><p>A motor drives the intake. Flexible wheels grip the ball. Spare hardware lets us replace a worn part and continue testing.</p></div>
+        </div>
+      <p class="credit">Team contact &nbsp; <a href="mailto:Robotics@icbrushycreek.org">Robotics@icbrushycreek.org</a></p>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 06</span></div>
+    </article>
+    <article class="folio" id="process" aria-labelledby="heading-7">
+      <div class="folio-meta"><span>Engineering</span><span>07 / 15</span></div>
+      <header>
+        <h2 id="heading-7">Designing for quick repairs</h2>
+        <p class="intro">For the pollen intake, we chose a simple design constraint. We should be able to explain why each part is there and replace it when it wears out.</p>
+      </header>
+      <dl class="figures">
+        <div><dt>Design envelope per side</dt><dd>18 in</dd></div>
+        <div><dt>Flexible intake wheels</dt><dd>2</dd></div>
+        <div><dt>Retaining lip</dt><dd>1</dd></div>
+      </dl>
+      <div class="pair">
+        <div class="points">
+          <div><h3>Fit</h3><p>We’re designing within an 18 × 18 × 18 inch robot envelope. The ramp, wheel supports and bin all compete for that space.</p></div>
+          <div><h3>Capacity</h3><p>The storage box needs room for more than one ball. A second ball must be able to enter while the first stays inside.</p></div>
+          <div><h3>Access</h3><p>Supporting a wheel with a motor and a bearing keeps the assembly simple. We can check the shaft and wheel separately.</p></div>
+        </div>
+        <figure class="practice"><img src="practice-24.jpg" width="489" height="340" alt="A teammate kneels over the chassis holding a wired mechanism." loading="lazy" decoding="async"><figcaption>Checking how a wired assembly fits over the chassis.</figcaption></figure>
+      </div>
+      <div class="note"><h3>The tradeoff</h3><p>A taller lip may hold balls more securely, but the wheels have to push each ball higher. The next test is to find the lowest lip that still prevents rollback.</p></div>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 07</span></div>
+    </article>
+    <article class="folio" id="pollen-intake" aria-labelledby="heading-8">
+      <div class="folio-meta"><span>Engineering</span><span>08 / 15</span></div>
+      <header>
+        <h2 id="heading-8">Inside the pollen intake</h2>
+        <p class="intro">Our proposed intake uses a ramp, two powered wheels and a storage bin. The moving parts do their work at one point along the ball’s path.</p>
+      </header>
+      <figure class="drawing">
+        <svg role="img" aria-label="Side view of a pollen ball climbing a ramp, passing under the wheel and dropping into a bin." viewBox="0 0 620 285" xmlns="http://www.w3.org/2000/svg">
+          <defs><pattern id="section-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 22V0H22" fill="none" stroke="#c7e1ed" stroke-width="1"/></pattern></defs>
+          <rect width="620" height="285" fill="url(#section-grid)"/>
+          <g stroke="#132936" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none">
+            <path fill="#d4e8ef" d="M368 155h12v63h190V99h11v132H368Z"/>
+            <path fill="#9cbed0" d="M35 231L345 143H380V166H348L98 242H35Z"/>
+            <path d="M42 242H590M86 231H118V242M559 231V242"/>
+            <g transform="translate(263,76)"><circle r="44" fill="#5ca7cf"/><circle r="35" fill="#deeff7"/><circle r="11" fill="#fff"/><path d="M-7 -18L4 -29" transform="rotate(0)"/><path d="M-7 -18L4 -29" transform="rotate(45)"/><path d="M-7 -18L4 -29" transform="rotate(90)"/><path d="M-7 -18L4 -29" transform="rotate(135)"/><path d="M-7 -18L4 -29" transform="rotate(180)"/><path d="M-7 -18L4 -29" transform="rotate(225)"/><path d="M-7 -18L4 -29" transform="rotate(270)"/><path d="M-7 -18L4 -29" transform="rotate(315)"/></g>
+            <circle cx="110" cy="185" r="23" fill="#ffcf53" /><circle cx="277" cy="138" r="23" fill="#ffcf53" /><circle cx="414" cy="195" r="23" fill="#ffcf53" /><circle cx="463" cy="195" r="23" fill="#ffcf53" />
+            <path stroke="#397493" stroke-dasharray="6 8" d="M140 175L246 146M307 131Q395 94 414 163"/>
+            <path d="M193 243L183 216L151 202M216 55H135M465 138H508V183"/>
+            <text x="151" y="270" font-family="Segoe UI, sans-serif" font-weight="650" font-size="21" fill="black" stroke="none">Ramp</text><text x="28" y="58" font-family="Segoe UI, sans-serif" font-weight="650" font-size="21" fill="black" stroke="none">Flex wheel</text><text x="404" y="126" font-family="Segoe UI, sans-serif" font-weight="650" font-size="21" fill="black" stroke="none">Storage bin</text></g>
+        </svg>
+        <figcaption>Pollen intake concept, side view. The second wheel sits behind the first in this view. Diagram not to scale.</figcaption>
+      </figure>
+      <div class="points">
+          <div><h3>Collect</h3><p>The bottom of the ramp meets the ball near the floor and guides it toward the flex wheels.</p></div>
+          <div><h3>Pull</h3><p>The wheels compress slightly as they grip the ball. Their rotation carries it up the ramp and over the edge of the bin.</p></div>
+          <div><h3>Retain</h3><p>Once the ball drops into the box, a small lip at the entrance helps keep it from rolling back down the ramp.</p></div>
+        </div>
+      <p class="credit">Design source &nbsp; · &nbsp; Taim Ababneh, <cite>FTC Intake Project</cite>, Onshape concept.</p>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 08</span></div>
+    </article>
+    <article class="folio" id="performance" aria-labelledby="heading-9">
+      <div class="folio-meta"><span>Engineering</span><span>09 / 15</span></div>
+      <header>
+        <h2 id="heading-9">Our rookie season in numbers</h2>
+        <p class="intro">In DECODE, our estimated scoring contribution rose from 33.3 at our first league meet to 122.3 at regionals. Those results give us a starting point for reviewing match data.</p>
+      </header>
+      <figure class="bars ">
+        <h3>Overall OPR by event</h3>
+        <dl>
+          <div><dt>Meet 1</dt><dd><span style="--value:26.64%" aria-hidden="true"></span>33.3</dd></div>
+          <div><dt>Meet 2</dt><dd><span style="--value:26.64%" aria-hidden="true"></span>33.3</dd></div>
+          <div><dt>Meet 3</dt><dd><span style="--value:33.52%" aria-hidden="true"></span>41.9</dd></div>
+          <div><dt>Tournament</dt><dd><span style="--value:68.40%" aria-hidden="true"></span>85.5</dd></div>
+          <div><dt>Aero Division</dt><dd><span style="--value:97.84%" aria-hidden="true"></span>122.3</dd></div>
+        </dl>
+        <figcaption>2025–26 DECODE · Non-penalty Offensive Power Rating (OPR).</figcaption>
+      </figure>
+      <dl class="figures">
+        <div><dt>Average overall OPR</dt><dd>65.5</dd></div>
+        <div><dt>Aero qualifier record</dt><dd>5–1</dd></div>
+        <div><dt>Of 24 in Aero qualifying</dt><dd>3rd</dd></div>
+      </dl>
+      <div class="points">
+          <div><h3>How to read the chart</h3><p>OPR estimates a robot’s contribution from alliance scores. Our scouting report weighted each event’s OPR by the number of qualification matches we played there.</p></div>
+          <div><h3>What we want to measure this year</h3><p>An alliance score alone can’t tell us whether our intake worked. We want to track how often we collect a ball on the first attempt and how often it rolls out.</p></div>
+        </div>
+      <p class="credit">Source &nbsp; · &nbsp; ONYX scouting report, based on <a href="https://ftc-reference.com/teams/31675?season=2025">FTC-Reference event data</a>.</p>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 09</span></div>
+    </article>
+    <article class="folio" id="ramp" aria-labelledby="heading-10">
+      <div class="folio-meta"><span>Hardware</span><span>10 / 15</span></div>
+      <header>
+        <h2 id="heading-10">Finding the right gap</h2>
+        <p class="intro">A ball can travel all the way up to a spinning wheel and still go nowhere. The distance between the wheel and the ramp determines whether the wheel can pull it through.</p>
+      </header>
+      <figure class="drawing">
+        <svg role="img" aria-label="Two examples show the wheel too far from a ball, then lowered to touch it on the same ramp." viewBox="0 0 620 270" xmlns="http://www.w3.org/2000/svg">
+          <defs><pattern id="gap-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 22V0H22" fill="none" stroke="#c7e1ed" stroke-width="1"/></pattern></defs>
+          <rect width="620" height="270" fill="url(#gap-grid)"/>
+          <g stroke="#132936" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none">
+            <path d="M310 20V248" stroke="#90b8c9" stroke-dasharray="5 6"/>
+            <g transform="translate(0,0)">
+              <path d="M22 202L274 140V158L22 220Z" fill="#abcddd"/>
+              <g transform="translate(135,57)"><circle r="36" fill="#5ca7cf"/><circle r="27" fill="#deeff7"/><circle r="11" fill="#fff"/><path d="M-7 -18L4 -21" transform="rotate(0)"/><path d="M-7 -18L4 -21" transform="rotate(45)"/><path d="M-7 -18L4 -21" transform="rotate(90)"/><path d="M-7 -18L4 -21" transform="rotate(135)"/><path d="M-7 -18L4 -21" transform="rotate(180)"/><path d="M-7 -18L4 -21" transform="rotate(225)"/><path d="M-7 -18L4 -21" transform="rotate(270)"/><path d="M-7 -18L4 -21" transform="rotate(315)"/></g>
+              <circle cx="154" cy="142" r="28" fill="#ffcf53" />
+              <path d="M129 97h41m-41 13h41m-9 -13v13" stroke="#2c687b"/>
+              <text x="42" y="249" font-family="Segoe UI, sans-serif" font-weight="650" font-size="21" fill="black" stroke="none">Gap above the ball</text></g><g transform="translate(310,0)">
+              <path d="M22 202L274 140V158L22 220Z" fill="#abcddd"/>
+              <g transform="translate(135,88)"><circle r="36" fill="#5ca7cf"/><circle r="27" fill="#deeff7"/><circle r="11" fill="#fff"/><path d="M-7 -18L4 -21" transform="rotate(0)"/><path d="M-7 -18L4 -21" transform="rotate(45)"/><path d="M-7 -18L4 -21" transform="rotate(90)"/><path d="M-7 -18L4 -21" transform="rotate(135)"/><path d="M-7 -18L4 -21" transform="rotate(180)"/><path d="M-7 -18L4 -21" transform="rotate(225)"/><path d="M-7 -18L4 -21" transform="rotate(270)"/><path d="M-7 -18L4 -21" transform="rotate(315)"/></g>
+              <circle cx="154" cy="142" r="28" fill="#ffcf53" />
+              <path d="M161 114h59l13 -15" stroke="#2c687b"/>
+              <text x="42" y="249" font-family="Segoe UI, sans-serif" font-weight="650" font-size="21" fill="black" stroke="none">Wheel makes contact</text></g></g>
+        </svg>
+        <figcaption>Design comparison. Changing wheel height changes how firmly the wheel grips a ball on the same ramp.</figcaption>
+      </figure>
+      <div class="pair">
+        <div class="points">
+          <div><h3>Too much space</h3><p>The ball slips under the wheel without enough contact. The wheel spins, but the ball can roll back down.</p></div>
+        </div>
+        <div class="points">
+          <div><h3>Too little space</h3><p>The wheel presses hard against the ball. The extra resistance can slow the intake or wedge the ball against the ramp.</p></div>
+        </div>
+      </div>
+      <div class="note"><h3>Proposed test</h3><p>Keep the ball, ramp angle and motor command the same. Change only the wheel height. For each gap, count successful pickups, slips and jams over ten attempts.</p></div>
+      <p class="credit">First-pass pickup rate = balls collected on the first try ÷ total attempts.</p>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 10</span></div>
+    </article>
+    <article class="folio" id="drive" aria-labelledby="heading-11">
+      <div class="folio-meta"><span>Hardware</span><span>11 / 15</span></div>
+      <header>
+        <h2 id="heading-11">Supporting the flex wheels</h2>
+        <p class="intro">Each wheel needs a way to turn and a way to stay aligned. Taim’s design pairs a motor on one end of the shaft with a bearing on the other.</p>
+      </header>
+      <figure class="drawing">
+        <svg role="img" aria-label="Front view of one roller assembly, with the motor at the left, a wheel on an eight millimeter shaft and a bearing supporting the far end." viewBox="0 0 620 260" xmlns="http://www.w3.org/2000/svg">
+          <defs><pattern id="shaft-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 22V0H22" fill="none" stroke="#c7e1ed" stroke-width="1"/></pattern></defs>
+          <rect width="620" height="260" fill="url(#shaft-grid)"/>
+          <g stroke="#132936" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none">
+            <path d="M50 220H564V234H50Z" fill="#bdd9e7"/>
+            <rect x="149" y="82" width="20" height="138" fill="#a7c7d7"/><rect x="447" y="82" width="20" height="138" fill="#a7c7d7"/>
+            <rect x="95" y="124" width="409" height="16" fill="#fff"/>
+            <rect x="32" y="98" width="116" height="68" rx="9" fill="#d1e0e8"/>
+            <path d="M54 98V166M115 98V166M45 115H59M45 132H59M45 149H59"/>
+            <rect x="437" y="107" width="40" height="50" rx="4" fill="#fff"/>
+            <path d="M448 109V157M466 109V157M437 124H477V140H437" fill="#a7c7d7"/>
+            <rect x="273" y="63" width="76" height="139" rx="7" fill="#61acd4"/>
+            <path d="M276 82l70 -10" stroke="#285674"/><path d="M276 99l70 -10" stroke="#285674"/><path d="M276 116l70 -10" stroke="#285674"/><path d="M276 133l70 -10" stroke="#285674"/><path d="M276 150l70 -10" stroke="#285674"/><path d="M276 167l70 -10" stroke="#285674"/><path d="M276 184l70 -10" stroke="#285674"/>
+            <path d="M311 48V62M456 96V50M216 148V178M85 58V89"/>
+            <text x="48" y="45" font-family="Segoe UI, sans-serif" font-weight="650" font-size="21" fill="black" stroke="none">Motor</text><text x="261" y="38" font-family="Segoe UI, sans-serif" font-weight="650" font-size="21" fill="black" stroke="none">Flex wheel</text><text x="414" y="38" font-family="Segoe UI, sans-serif" font-weight="650" font-size="21" fill="black" stroke="none">Bearing</text><text x="191" y="205" font-family="Segoe UI, sans-serif" font-weight="650" font-size="21" fill="black" stroke="none">Shaft</text></g>
+        </svg>
+        <figcaption>One wheel assembly from Taim’s intake proposal. The drawing shows the support points, not production dimensions.</figcaption>
+      </figure>
+      <div class="points">
+          <div><h3>Motor and shaft</h3><p>The Onshape project specifies a 5204 series motor, part 5204-8002-0019, with an 8 mm REX shaft. The shaft transfers rotation to the wheel.</p></div>
+          <div><h3>Bearing</h3><p>The bearing supports the far end of the shaft. If the supports sit at different heights, the shaft can bind.</p></div>
+          <div><h3>Flex wheel</h3><p>The flexible rim yields as the ball passes underneath. The contact between the rim and the ball moves the ball along the ramp.</p></div>
+        </div>
+      <div class="note"><h3>Assembly check</h3><p>With power disconnected, turn the shaft by hand. Check that the wheel clears its mounts through a full rotation before testing with a ball.</p></div>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 11</span></div>
+    </article>
+    <article class="folio" id="storage" aria-labelledby="heading-12">
+      <div class="folio-meta"><span>Hardware</span><span>12 / 15</span></div>
+      <header>
+        <h2 id="heading-12">Keeping the ball in the bin</h2>
+        <p class="intro">Once a ball clears the wheel, it needs to stay put. A raised lip can hold it inside the box without a second powered mechanism.</p>
+      </header>
+      <figure class="drawing">
+        <svg role="img" aria-label="A ball rolls over a short raised lip and rests below it in the bin. A second ball sits behind it." viewBox="0 0 620 232" xmlns="http://www.w3.org/2000/svg">
+          <defs><pattern id="lip-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 22V0H22" fill="none" stroke="#c7e1ed" stroke-width="1"/></pattern></defs>
+          <rect width="620" height="232" fill="url(#lip-grid)"/>
+          <g stroke="#132936" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none">
+            <path d="M34 164L188 116H250V94H265V185H547V68H562V200H250V132H188L34 180Z" fill="#a9ccda"/>
+            <circle cx="159" cy="94" r="29" fill="#ffcf53" /><circle cx="294" cy="155" r="29" fill="#ffcf53" /><circle cx="355" cy="155" r="29" fill="#ffcf53" />
+            <path stroke-dasharray="5 8" stroke="#397493" d="M196 80Q269 34 314 110"/>
+            <path d="M385 51H339L272 94M473 166V128H424"/>
+            <text x="394" y="57" font-family="Segoe UI, sans-serif" font-weight="650" font-size="21" fill="black" stroke="none">Retaining lip</text><text x="395" y="115" font-family="Segoe UI, sans-serif" font-weight="650" font-size="21" fill="black" stroke="none">Bin floor</text></g>
+        </svg>
+        <figcaption>Side view of the proposed bin. Once a ball drops to the lower floor, the lip helps keep it inside.</figcaption>
+      </figure>
+      <div class="table-block">
+        <h3>Proposed test plan</h3>
+        <table>
+          <thead><tr><th>Trial</th><th>What to change</th><th>What to record</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Entry</th><td>Try different lip heights.</td><td>Balls that clear the lip on the first pass.</td></tr>
+            <tr><th scope="row">Retention</th><td>Stop, reverse and turn with a ball inside.</td><td>Balls that roll back onto the ramp.</td></tr>
+            <tr><th scope="row">Capacity</th><td>Feed a second ball into the occupied bin.</td><td>Jams or balls pushed back out.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note"><h3>How we’ll choose</h3><p>Compare each lip height over the same number of trials. Favor the lowest one that keeps the balls inside without reducing first-pass pickups.</p></div>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 12</span></div>
+    </article>
+    <article class="folio" id="autonomous" aria-labelledby="heading-13">
+      <div class="folio-meta"><span>Software</span><span>13 / 15</span></div>
+      <header>
+        <h2 id="heading-13">The first 30 seconds</h2>
+        <p class="intro">Zain writes the autonomous code that runs before anyone touches the controls. At our first BIOBUZZ meet, our alliances scored between 5 and 25 points in this phase.</p>
+      </header>
+      <figure class="bars ">
+        <h3>Autonomous points by match</h3>
+        <dl>
+          <div><dt>Q3</dt><dd><span style="--value:83.33%" aria-hidden="true"></span>25</dd></div>
+          <div><dt>Q6</dt><dd><span style="--value:36.67%" aria-hidden="true"></span>11</dd></div>
+          <div><dt>Q9</dt><dd><span style="--value:16.67%" aria-hidden="true"></span>5</dd></div>
+          <div><dt>Q12</dt><dd><span style="--value:26.67%" aria-hidden="true"></span>8</dd></div>
+          <div><dt>Q19</dt><dd><span style="--value:26.67%" aria-hidden="true"></span>8</dd></div>
+        </dl>
+        <figcaption>Our alliance’s points in five qualifying matches at <a href="https://ftc-events.firstinspires.org/2026/USTXCECAM1/qualifications/3">CARL Meet 1</a>.</figcaption>
+      </figure>
+      <div class="pair">
+        <figure class="practice"><img src="practice-20.jpg" width="447" height="338" alt="A teammate points across the field beside an open laptop." loading="lazy" decoding="async"><figcaption>Reviewing the field from the driver’s side.</figcaption></figure>
+        <div class="points">
+          <div><h3>Our highest score</h3><p>In qualification 3, our alliance earned 20 points at the hive and 5 for parking. In the other four matches, our alliances earned no autonomous hive points.</p></div>
+          <div><h3>What to test next</h3><p>Run the same routine from a marked starting spot. Record the robot’s ending position, then change the starting angle slightly and compare the runs.</p></div>
+        </div>
+      </div>
+      <p class="credit">BIOBUZZ &nbsp; · &nbsp; Central Austin Robotics League &nbsp; · &nbsp; November 22, 2026</p>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 13</span></div>
+    </article>
+    <article class="folio" id="teleop" aria-labelledby="heading-14">
+      <div class="folio-meta"><span>Software</span><span>14 / 15</span></div>
+      <header>
+        <h2 id="heading-14">When the drivers take over</h2>
+        <p class="intro">During two minutes of TeleOp, the drivers use the controls to move the robot and run its mechanisms. Zain’s code translates their inputs into motor commands.</p>
+      </header>
+      <figure class="bars sea">
+        <h3>TeleOp points by match</h3>
+        <dl>
+          <div><dt>Q3</dt><dd><span style="--value:93.33%" aria-hidden="true"></span>28</dd></div>
+          <div><dt>Q6</dt><dd><span style="--value:40.00%" aria-hidden="true"></span>12</dd></div>
+          <div><dt>Q9</dt><dd><span style="--value:93.33%" aria-hidden="true"></span>28</dd></div>
+          <div><dt>Q12</dt><dd><span style="--value:100.00%" aria-hidden="true"></span>30</dd></div>
+          <div><dt>Q19</dt><dd><span style="--value:76.67%" aria-hidden="true"></span>23</dd></div>
+        </dl>
+        <figcaption>Our alliance’s points in five qualifying matches at <a href="https://ftc-events.firstinspires.org/2026/USTXCECAM1/qualifications/12">CARL Meet 1</a>.</figcaption>
+      </figure>
+      <div class="pair">
+        <div class="points">
+          <div><h3>A one-point win</h3><p>In qualification 9, our alliance trailed 5–13 after autonomous. We scored 28 TeleOp points to the other alliance’s 19 and won 33–32.</p></div>
+          <div><h3>Where the points came from</h3><p>In qualification 12, our alliance earned 20 points at the hive, 5 in the garden and 5 for parking. That was our strongest TeleOp score of the meet.</p></div>
+        </div>
+        <figure class="practice"><img src="practice-01.jpg" width="463" height="340" alt="The team watches its robot on the practice field." loading="lazy" decoding="async"><figcaption>Driver practice on the BIOBUZZ field.</figcaption></figure>
+      </div>
+      <p class="credit">Match detail &nbsp; · &nbsp; <a href="https://ftc-events.firstinspires.org/2026/USTXCECAM1/qualifications/9">Qualification 9</a> &nbsp; / &nbsp; <a href="https://ftc-events.firstinspires.org/2026/USTXCECAM1/qualifications/12">Qualification 12</a></p>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 14</span></div>
+    </article>
+    <article class="folio" id="competition" aria-labelledby="heading-15">
+      <div class="folio-meta"><span>Competition</span><span>15 / 15</span></div>
+      <header>
+        <h2 id="heading-15">CARL League Meet 1</h2>
+        <p class="intro">Our first Central Austin Robotics League meet took place at the Austin STEM Center on November 22, 2026. We won two of our five qualifying matches.</p>
+      </header>
+      <div class="table-block">
+        <h3>Our alliance’s scores</h3>
+        <table class="scores">
+          <thead><tr><th>Match</th><th>Auto</th><th>TeleOp</th><th>Final</th><th>Result</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://ftc-events.firstinspires.org/2026/USTXCECAM1/qualifications/3">Q3</a></th><td>25</td><td>28</td><td>53–225</td><td>Loss</td></tr>
+            <tr><th scope="row"><a href="https://ftc-events.firstinspires.org/2026/USTXCECAM1/qualifications/6">Q6</a></th><td>11</td><td>12</td><td>23–66</td><td>Loss</td></tr>
+            <tr><th scope="row"><a href="https://ftc-events.firstinspires.org/2026/USTXCECAM1/qualifications/9">Q9</a></th><td>5</td><td>28</td><td>33–32</td><td>Win</td></tr>
+            <tr><th scope="row"><a href="https://ftc-events.firstinspires.org/2026/USTXCECAM1/qualifications/12">Q12</a></th><td>8</td><td>30</td><td>38–25</td><td>Win</td></tr>
+            <tr><th scope="row"><a href="https://ftc-events.firstinspires.org/2026/USTXCECAM1/qualifications/19">Q19</a></th><td>8</td><td>23</td><td>31–47</td><td>Loss</td></tr>
+          </tbody>
+        </table>
+        <p class="credit">Our score appears first. Each match links to its official score breakdown.</p>
+      </div>
+      <div class="pair">
+        <div class="points">
+          <div><h3>Our closest match</h3><p>We won qualification 9 by a single point after starting TeleOp eight points behind.</p></div>
+        </div>
+        <div class="points">
+          <div><h3>Our widest win</h3><p>In qualification 12, the autonomous period ended in an 8–8 tie. Our alliance’s 30–17 TeleOp advantage decided the match.</p></div>
+        </div>
+      </div>
+      <div class="note"><h3>Recognition in our rookie season</h3><p>In DECODE, our team earned the Sustain Award at the Central X-Stream League Tournament and the Compass Award at the Central Texas Regional Championship.</p></div>
+      <p class="credit"><a href="index.html#schedule">Season schedule</a> &nbsp; · &nbsp; <a href="https://ftcscout.org/teams/31675?season=2026">2026–27 on FTCScout</a> &nbsp; · &nbsp; <a href="https://ftcscout.org/teams/31675?season=2025">Rookie results</a></p>
+      <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 15</span></div>
+    </article>
+  </div>
 </main>
 </body>
 </html>

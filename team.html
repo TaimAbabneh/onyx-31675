@@ -1,10 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Team portfolio | ONYX Robotics</title><link rel="canonical" href="portfolio.html">
+<title>Meet the team | ONYX Robotics</title><link rel="canonical" href="index.html#members">
 <script>
-const anchors = {"#schedule":"schedule","#intake":"intake","#support":"support","#history-heading":"rookie-season","#rookie-season":"rookie-season","#team-photos":"","#pit-thoughts":""};
-const section = anchors[location.hash];
-location.replace(section ? "index.html#" + section : (["#team-photos", "#pit-thoughts"].includes(location.hash) ? "portfolio.html#team-photos" : "portfolio.html"));
+const anchors = ["home","members","team-photos","zain-qadri","about","mission","season","schedule","intake","support","rookie-season","sponsors","contact"];
+const id = location.hash.slice(1);
+const legacy = {"pit-thoughts":"team-photos","history-heading":"rookie-season"};
+location.replace("index.html#" + (anchors.includes(id) ? id : (Object.hasOwn(legacy,id) ? legacy[id] : "members")));
 </script>
-<noscript><meta http-equiv="refresh" content="0;url=portfolio.html"></noscript></head>
-<body><a href="portfolio.html">Team portfolio at ONYX Robotics</a></body></html>
+<noscript><meta http-equiv="refresh" content="0;url=index.html#members"></noscript></head>
+<body><a href="index.html#members">Meet the team at ONYX Robotics</a></body></html>

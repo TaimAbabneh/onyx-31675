@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#121b26">
   <title>ONYX Robotics | FTC Team 31675</title>
-  <meta name="description" content="Meet ONYX Robotics, FTC Team 31675 in Cedar Park, Texas. Explore the team portfolio, match schedule and sponsors.">
+  <meta name="description" content="Meet ONYX Robotics, FTC Team 31675 in Cedar Park, Texas. Explore our engineering portfolio, match schedule and sponsors.">
   <meta property="og:title" content="ONYX Robotics | FTC Team 31675">
   <meta property="og:description" content="Practice photos, meet dates and the student robot design from Cedar Park, Texas.">
   <link rel="icon" href="onyx-kit-mark.png">
-  <link rel="stylesheet" href="site.css?v=full-frame">
-  <script defer src="navigation.js?v=1"></script>
-  <script defer src="site.js?v=team3"></script>
+  <link rel="stylesheet" href="site.css?v=onyx26">
+  <script defer src="navigation.js?v=onyx26"></script>
+  <script defer src="portfolio-gallery.js?v=1"></script>
+  <script defer src="site.js?v=onyx26"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -20,9 +21,14 @@
     <a class="brand" href="#home" aria-label="ONYX Robotics home"><img src="onyx-kit-mark.png" width="36" height="36" alt="">ONYX</a>
     <button class="menu-toggle" type="button" aria-controls="site-links" aria-expanded="false" hidden>Menu <span aria-hidden="true"></span></button>
     <nav id="site-links" aria-label="Main navigation">
-      <a href="#home" aria-current="location">Home</a><a href="portfolio.html" aria-label="Team portfolio">Portfolio</a><a href="#season">Season</a><a href="#sponsors">Sponsors</a>
+      <a href="#home" aria-current="location">Home</a>
+      <a href="#about">About</a>
+      <a href="#members">Team</a>
+      <a href="#season">Season</a>
+      <a href="#sponsors">Sponsors</a>
+      <a href="portfolio.html">Portfolio</a>
     </nav>
-    <a class="donate" href="https://www.zeffy.com/en-US/donation-form/donate-to-icbc-robotica">Donate</a>
+    <a class="donate" href="#support">Donate</a>
   </div>
 </header>
 <main id="main">
@@ -32,7 +38,7 @@
         <p class="eyebrow hero-eyebrow">FIRST Tech Challenge</p>
         <h1 id="home-title">ONYX <span>#31675</span></h1>
         <p class="hero-local">Islamic Center of Brushy Creek<br>Cedar Park, Texas</p>
-        <div class="hero-links"><a class="button" href="portfolio.html#members">Meet the team <span aria-hidden="true">&rarr;</span></a><a class="quiet-link" href="#schedule">Match schedule <span aria-hidden="true">&darr;</span></a></div>
+        <div class="hero-links"><a class="button" href="#members">Meet the team <span aria-hidden="true">&rarr;</span></a><a class="quiet-link" href="#schedule">Match schedule <span aria-hidden="true">&darr;</span></a></div>
       </div>
       <a class="field-photo" href="onyx-team-portrait-1600.webp?v=full-frame" aria-label="Open the full-size ONYX team photo">
         <img class="field-art" src="onyx-team-portrait-1600.webp?v=full-frame" srcset="onyx-team-portrait-800.webp?v=full-frame 800w, onyx-team-portrait-1120.webp?v=full-frame 1120w, onyx-team-portrait-1600.webp?v=full-frame 1600w" sizes="(max-width: 760px) 96vw, (max-width: 1565px) 60vw, 920px" width="1600" height="1200" alt="ONYX teammates in black team shirts stand with their robot and its blue 31675 number plate." fetchpriority="high">
@@ -48,7 +54,7 @@
       </div>
       <figure class="practice-print">
         <img src="practice-25.jpg" width="490" height="335" alt="Two ONYX teammates working with a laptop and motor beside the robot." decoding="async" loading="lazy">
-        <figcaption>Motor testing at practice <a href="portfolio.html#team-photos">View gallery <span aria-hidden="true">&rarr;</span></a></figcaption>
+        <figcaption>Motor testing at practice <a href="#team-photos">View gallery <span aria-hidden="true">&rarr;</span></a></figcaption>
       </figure>
     </div>
   </section>
@@ -56,6 +62,76 @@
     <div class="container mission-statement">
       <h2 id="mission-heading">Our mission</h2>
       <p>We want more students in our community to see themselves as engineers. By sharing what we build, what breaks, and how we fix it, we hope to give the next student the confidence to try an idea of their own.</p>
+    </div>
+  </section>
+  <section id="members" class="roster container" aria-labelledby="members-heading">
+    <header class="roster-heading">
+      <h2 id="members-heading">Meet the team</h2>
+      <a class="gallery-link" href="#team-photos">Practice photos <span aria-hidden="true">&darr;</span></a>
+    </header>
+    <div class="leadership">
+        <article class="member leader">
+          <div class="member-mark" aria-hidden="true"><img src="onyx-kit-mark.png" alt="" width="36" height="36"></div>
+          <div><p class="member-role">Mentorship</p><h3>Team coach</h3></div>
+        </article>
+        <article class="member leader">
+          <div class="member-mark" aria-hidden="true">I</div>
+          <div><p class="member-role">Team captain</p><h3>Ibrahim</h3></div>
+        </article>
+    </div>
+    <div class="profile-list">
+        <article class="member profile">
+          <div class="member-mark" aria-hidden="true">TM</div>
+          <div class="member-name"><p class="member-role">Hardware design</p><h3>Taafeef Muntasir</h3></div>
+          <div class="member-copy"><p>Hi, I&rsquo;m Taafeef! I like geometry and soccer. At practice, I use CAD to turn a teammate&rsquo;s idea into a part we can actually put on the robot.</p><p class="goal"><strong>What is my goal for team ONYX?</strong> I&rsquo;d love to see one of my designs on the field at Worlds.</p></div>
+        </article>
+        <article class="member profile" id="zain-qadri">
+          <img class="member-portrait" src="zain-qadri.webp" width="360" height="450" alt="Zain Qadri" loading="lazy" decoding="async">
+          <div class="member-name"><p class="member-role">Software</p><h3>Zain Qadri</h3></div>
+          <div class="member-copy"><p>Hey, I&rsquo;m Zain. I write our autonomous and TeleOp code. When the robot does something I definitely didn&rsquo;t ask it to do, I get to figure out why. Outside practice, I play video games and basketball.</p><p class="goal"><strong>What is my goal for team ONYX?</strong> I want to see our code run at Worlds.</p></div>
+        </article>
+        <article class="member profile">
+          <div class="member-mark" aria-hidden="true">TA</div>
+          <div class="member-name"><p class="member-role">Hardware</p><h3>Taim Ababneh</h3></div>
+          <div class="member-copy"><p>Hi, I&rsquo;m Taim! I design parts in CAD and help assemble them. My favorite part is tracking down why something won&rsquo;t move, fixing it, and trying again. I&rsquo;m also into basketball and video games.</p><p class="goal"><strong>What is my goal for team ONYX?</strong> I want to win Worlds with our team.</p></div>
+        </article>
+    </div>
+  </section>
+  <section id="team-photos" class="photos" aria-labelledby="gallery-heading">
+    <div class="container gallery" role="region" aria-label="Practice photo gallery" tabindex="0">
+      <div class="gallery-copy">
+        <h2 id="gallery-heading">Practice photos</h2>
+        <div class="current-photo" aria-live="polite" aria-atomic="true">
+          <p class="position">Photo <span id="photo-position">1</span> of 16</p>
+          <p id="photo-error" role="status" hidden></p>
+          <p id="photo-caption">Four teammates work together on the chassis at floor level.</p>
+        </div>
+      </div>
+      <div class="photo-stage">
+        <button class="arrow previous" type="button" aria-label="Previous photo" aria-controls="team-photos-track" hidden>←</button>
+        <div class="paper">
+          <ul id="team-photos-track" class="slides" aria-label="Practice photos" tabindex="0">
+                <li><img src="practice-27.jpg" width="482" height="340" alt="Four teammates work together on the chassis at floor level." loading="lazy" decoding="async"></li>
+                <li><img src="practice-01.jpg" width="463" height="340" alt="The team watches its robot on the practice field." loading="lazy" decoding="async"></li>
+                <li><img src="practice-26.jpg" width="353" height="451" alt="A teammate fits a part to a black metal mechanism at the workbench." loading="lazy" decoding="async"></li>
+                <li><img src="practice-21.jpg" width="488" height="341" alt="Two teammates sit beside the robot under the red and blue baskets." loading="lazy" decoding="async"></li>
+                <li><img src="practice-25.jpg" width="490" height="335" alt="Two teammates test a motor with a laptop beside the robot." loading="lazy" decoding="async"></li>
+                <li><img src="practice-18.jpg" width="447" height="332" alt="A mentor holds a mechanism beside the student at the laptop." loading="lazy" decoding="async"></li>
+                <li><img src="practice-24.jpg" width="489" height="340" alt="A teammate kneels over the chassis holding a wired mechanism." loading="lazy" decoding="async"></li>
+                <li><img src="practice-08.jpg" width="482" height="341" alt="A standing teammate holds a yellow part while another works on a laptop." loading="lazy" decoding="async"></li>
+                <li><img src="practice-20.jpg" width="447" height="338" alt="A teammate points across the field beside an open laptop." loading="lazy" decoding="async"></li>
+                <li><img src="practice-19.jpg" width="481" height="341" alt="Four teammates sit on the practice field near a scoring target." loading="lazy" decoding="async"></li>
+                <li><img src="practice-03.jpg" width="477" height="341" alt="A student types on a laptop in the workshop circle." loading="lazy" decoding="async"></li>
+                <li><img src="practice-16.jpg" width="481" height="311" alt="A mentor holds a yellow game piece next to the robot." loading="lazy" decoding="async"></li>
+                <li><img src="practice-23.jpg" width="447" height="258" alt="The group leans in to look at the chassis on the field." loading="lazy" decoding="async"></li>
+                <li><img src="practice-11.jpg" width="480" height="340" alt="A teammate holds up a yellow game piece." loading="lazy" decoding="async"></li>
+                <li><img src="practice-15.jpg" width="484" height="335" alt="The team gathers around the chassis and a roll of tape." loading="lazy" decoding="async"></li>
+                <li><img src="practice-04.jpg" width="481" height="340" alt="The team sits together between the workshop benches." loading="lazy" decoding="async"></li>
+          </ul>
+        </div>
+        <button class="arrow next" type="button" aria-label="Next photo" aria-controls="team-photos-track" hidden>→</button>
+      </div>
+      <div class="thumbs" aria-label="Choose a practice photo" role="group" hidden></div>
     </div>
   </section>
   <section id="season" aria-labelledby="season-title">
@@ -91,7 +167,7 @@
           <h3>The game</h3>
           <p>Robots collect pollen and nectar to score in the hive and flowers. Each match opens with 30 seconds of autonomous play, followed by two minutes of driver control.</p>
           <a class="text-link" href="https://ftc-resources.firstinspires.org/ftc/game">Official game manual ↗</a>
-          <details id="intake"><summary>Pollen intake design</summary><p>Our student-designed Onshape intake fits inside an 18-inch cube. A ramp guides each ball to two flex wheels, which draw it over a lip into the bin. The lip keeps the ball from rolling out.</p></details>
+          <details id="intake"><summary>Pollen intake design</summary><p>Our student-designed Onshape intake fits inside an 18-inch cube. A ramp guides each ball to two flex wheels, which draw it over a lip into the bin. The lip keeps the ball from rolling out.</p><a class="text-link" href="portfolio.html#pollen-intake">See the intake design in our portfolio</a></details>
         </div>
       </div>
       <section class="rookie" id="rookie-season" aria-labelledby="rookie-heading">
@@ -112,9 +188,9 @@
         <li><h3>Layne&rsquo;s Chicken Fingers</h3><img src="sponsor-laynes.webp" width="410" height="138" alt="" decoding="async" loading="lazy"></li>
         <li><h3>Round Rock Pharmacy</h3><img src="sponsor-round-rock.webp" width="510" height="93" alt="" decoding="async" loading="lazy"></li>
       </ul>
-      <div class="sponsor-links">
-        <a class="text-link" id="support" href="https://www.zeffy.com/en-US/donation-form/donate-to-icbc-robotica">Support ONYX <span aria-hidden="true">&nearr;</span></a>
-        <a class="text-link" id="contact" href="mailto:Robotics@icbrushycreek.org">Email the team</a>
+      <div class="sponsor-links" id="support">
+        <a class="button" href="https://www.zeffy.com/en-US/donation-form/donate-to-icbc-robotica">Donate to ONYX <span aria-hidden="true">&nearr;</span></a>
+        <a class="text-link" id="contact" href="mailto:Robotics@icbrushycreek.org">Robotics@icbrushycreek.org</a>
       </div>
     </div>
   </section>
