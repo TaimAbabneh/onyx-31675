@@ -9,10 +9,10 @@
   <meta property="og:title" content="ONYX Robotics | FTC Team 31675">
   <meta property="og:description" content="Meet ONYX, see our V1 robot and explore the 2026–27 BIOBUZZ season.">
   <link rel="icon" href="onyx-kit-mark.png">
-  <link rel="stylesheet" href="site.css?v=mission-gallery">
+  <link rel="stylesheet" href="site.css?v=clear-photos-1">
   <script defer src="navigation.js?v=v1photos"></script>
-  <script defer src="portfolio-gallery.js?v=v1photos"></script>
-  <script defer src="site.js?v=v1photos"></script>
+  <script defer src="portfolio-gallery.js?v=clear-photos-1"></script>
+  <script defer src="site.js?v=clear-photos-1"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -85,18 +85,18 @@
                 <li><img src="practice-27.jpg" width="482" height="340" alt="Four teammates work together on the chassis at floor level." loading="lazy" decoding="async"></li>
                 <li><img src="practice-01.jpg" width="463" height="340" alt="The team watches its robot on the practice field." loading="lazy" decoding="async"></li>
                 <li><img src="practice-26.jpg" width="353" height="451" alt="A teammate fits a part to a black metal mechanism at the workbench." loading="lazy" decoding="async"></li>
-                <li><img src="practice-21.jpg" width="488" height="341" alt="Two teammates sit beside the robot under the red and blue baskets." loading="lazy" decoding="async"></li>
+                <li><img class="practice-soft" src="practice-21.jpg" width="488" height="341" alt="Two teammates sit beside the robot under the red and blue baskets." loading="lazy" decoding="async"></li>
                 <li><img src="practice-25.jpg" width="490" height="335" alt="Two teammates test a motor with a laptop beside the robot." loading="lazy" decoding="async"></li>
                 <li><img src="practice-18.jpg" width="447" height="332" alt="A mentor holds a mechanism beside the student at the laptop." loading="lazy" decoding="async"></li>
-                <li><img src="practice-24.jpg" width="489" height="340" alt="A teammate kneels over the chassis holding a wired mechanism." loading="lazy" decoding="async"></li>
-                <li><img src="practice-08.jpg" width="482" height="341" alt="A standing teammate holds a yellow part while another works on a laptop." loading="lazy" decoding="async"></li>
-                <li><img src="practice-20.jpg" width="447" height="338" alt="A teammate points across the field beside an open laptop." loading="lazy" decoding="async"></li>
-                <li><img src="practice-19.jpg" width="481" height="341" alt="Four teammates sit on the practice field near a scoring target." loading="lazy" decoding="async"></li>
+                <li><img class="practice-soft" src="practice-24.jpg" width="489" height="340" alt="A teammate kneels over the chassis holding a wired mechanism." loading="lazy" decoding="async"></li>
+                <li><img class="practice-soft" src="practice-08.jpg" width="482" height="341" alt="A standing teammate holds a yellow part while another works on a laptop." loading="lazy" decoding="async"></li>
+                <li><img class="practice-soft" src="practice-20.jpg" width="447" height="338" alt="A teammate points across the field beside an open laptop." loading="lazy" decoding="async"></li>
+                <li><img class="practice-soft" src="practice-19.jpg" width="481" height="341" alt="Four teammates sit on the practice field near a scoring target." loading="lazy" decoding="async"></li>
                 <li><img src="practice-03.jpg" width="477" height="341" alt="A student types on a laptop in the workshop circle." loading="lazy" decoding="async"></li>
-                <li><img src="practice-16.jpg" width="481" height="311" alt="A mentor holds a yellow game piece next to the robot." loading="lazy" decoding="async"></li>
-                <li><img src="practice-23.jpg" width="447" height="258" alt="The group leans in to look at the chassis on the field." loading="lazy" decoding="async"></li>
-                <li><img src="practice-11.jpg" width="480" height="340" alt="A teammate holds up a yellow game piece." loading="lazy" decoding="async"></li>
-                <li><img src="practice-15.jpg" width="484" height="335" alt="The team gathers around the chassis and a roll of tape." loading="lazy" decoding="async"></li>
+                <li><img class="practice-soft" src="practice-16.jpg" width="481" height="311" alt="A mentor holds a yellow game piece next to the robot." loading="lazy" decoding="async"></li>
+                <li><img class="practice-soft" src="practice-23.jpg" width="447" height="258" alt="The group leans in to look at the chassis on the field." loading="lazy" decoding="async"></li>
+                <li><img class="practice-soft" src="practice-11.jpg" width="480" height="340" alt="A teammate holds up a yellow game piece." loading="lazy" decoding="async"></li>
+                <li><img class="practice-soft" src="practice-15.jpg" width="484" height="335" alt="The team gathers around the chassis and a roll of tape." loading="lazy" decoding="async"></li>
                 <li><img src="practice-04.jpg" width="481" height="340" alt="The team sits together between the workshop benches." loading="lazy" decoding="async"></li>
           </ul>
         </div>
@@ -132,41 +132,45 @@
   </section>
   <section id="robot" aria-labelledby="robot-heading">
     <div class="container robot-inner">
-      <header class="section-line">
+      <header class="section-line robot-heading">
         <h2 id="robot-heading">Our Robot <span class="version">V1</span></h2>
-        <a class="inline-link" href="portfolio.html#process">Engineering portfolio <svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        <div class="photo-choice" role="group" aria-label="Robot photo version">
+          <button type="button" data-mode="enhanced" aria-pressed="true" disabled>AI enhanced</button>
+          <button type="button" data-mode="original" aria-pressed="false" hidden>Originals</button>
+        </div>
+        <a class="inline-link" href="portfolio.html#process" aria-label="Engineering portfolio"><span>Engineering </span>Portfolio <svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
       </header>
       <div class="machines">
         <button class="machine" type="button" aria-label="View V1 · Three-quarter" aria-haspopup="dialog">
-          <img src="v1-angle.svg" alt="V1 from the rear corner, showing the frame, electronics and upper assembly." decoding="async" loading="lazy" width="360" height="340">
+          <img src="v1-angle-800.webp" data-full="v1-angle-1160.webp" data-original="v1-angle.svg" alt="V1 from the rear corner, showing the frame, electronics and upper assembly." decoding="async" loading="lazy" width="800" height="744">
           <span>Three-quarter</span><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
         </button>
         <button class="machine" type="button" aria-label="View V1 · Front" aria-haspopup="dialog">
-          <img src="v1-front.svg" alt="Front rollers, intake and top plate on the ONYX V1 robot." decoding="async" loading="lazy" width="360" height="340">
+          <img src="v1-front-480.webp" data-full="v1-front-1160.webp" data-original="v1-front.svg" alt="Front rollers, intake and top plate on the ONYX V1 robot." decoding="async" loading="lazy" width="480" height="459">
           <span>Front</span><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
         </button>
         <button class="machine" type="button" aria-label="View V1 · Rear" aria-haspopup="dialog">
-          <img src="v1-rear.svg" alt="The back of the robot with wiring and electronics exposed." decoding="async" loading="lazy" width="360" height="340">
+          <img src="v1-rear-480.webp" data-full="v1-rear-1160.webp" data-original="v1-rear.svg" alt="The back of the robot with wiring and electronics exposed." decoding="async" loading="lazy" width="480" height="391">
           <span>Rear</span><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
         </button>
         <button class="machine" type="button" aria-label="View V1 · Overhead" aria-haspopup="dialog">
-          <img src="v1-top.svg" alt="V1 from above, with the rollers along the top edge." decoding="async" loading="lazy" width="360" height="340">
+          <img src="v1-top-480.webp" data-full="v1-top-1160.webp" data-original="v1-top.svg" alt="V1 from above, with the rollers along the top edge." decoding="async" loading="lazy" width="480" height="414">
           <span>Overhead</span><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
         </button>
         <button class="machine" type="button" aria-label="View V1 · Side" aria-haspopup="dialog">
-          <img src="v1-side.svg" alt="The robot’s frame and upper assembly in profile." decoding="async" loading="lazy" width="360" height="340">
+          <img src="v1-side-480.webp" data-full="v1-side-1160.webp" data-original="v1-side.svg" alt="The robot’s frame and upper assembly in profile." decoding="async" loading="lazy" width="480" height="427">
           <span>Side</span><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
         </button>
       </div>
       <dialog id="robot-viewer" aria-labelledby="view-name">
         <div class="viewer-bar">
           <h3 id="view-name" aria-live="polite">V1</h3>
+          <span class="position"></span>
           <form method="dialog"><button class="round" aria-label="Close" autofocus><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form>
         </div>
         <div class="viewer-photo"></div>
         <div class="viewer-controls">
           <button type="button" class="round" aria-label="Previous robot view"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg></button>
-          <span class="position"></span>
           <button type="button" class="round" aria-label="Next robot view"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg></button>
         </div>
       </dialog>
@@ -233,5 +237,18 @@
     </div>
   </section>
 </main>
+  <svg class="photo-filter" aria-hidden="true" width="0" height="0" focusable="false">
+    <defs>
+      <filter id="practice-detail" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+        <feGaussianBlur stdDeviation=".95" edgeMode="duplicate" result="base"/>
+        <feComposite in="SourceGraphic" in2="base" operator="arithmetic" k2="1.48" k3="-.48"/>
+        <feComponentTransfer>
+          <feFuncR type="gamma" amplitude=".99" exponent=".96"/>
+          <feFuncG type="gamma" amplitude="1.01" exponent=".96"/>
+          <feFuncB type="gamma" amplitude="1.045" exponent=".96"/>
+        </feComponentTransfer>
+      </filter>
+    </defs>
+  </svg>
 </body>
 </html>

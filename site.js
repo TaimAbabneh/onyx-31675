@@ -68,21 +68,55 @@ if (upcoming) {
   event.querySelector(".event-copy").append(label);
 }
 
-// Keep the five robot views in the page and reuse their photos in the viewer.
+// The grid and the viewer always show the same photo version.
 const robotViews = Array.from(document.querySelectorAll(".machine"));
 const viewer = document.getElementById("robot-viewer");
 const photoArea = viewer.querySelector(".viewer-photo");
 const [backView, forwardView] = viewer.querySelectorAll(".viewer-controls button");
+const choice = document.querySelector(".robot-heading .photo-choice");
+forwardView.before(choice.cloneNode(true));
+const modes = document.querySelectorAll(".photo-choice button");
+const previews = robotViews.map(button => button.querySelector("img"));
 let viewIndex = 0;
+let mode = "enhanced";
+
+function setPhotoMode(nextMode) {
+  if (mode === nextMode) return;
+  mode = nextMode;
+  modes.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.mode === mode)));
+  previews.forEach(photo => { photo.src = photo.dataset[mode]; });
+  if (viewer.open) displayView(viewIndex);
+}
+
+previews.forEach(photo => {
+  photo.dataset.enhanced = photo.getAttribute("src");
+  // If a preview is unavailable, show the original set with its matching label.
+  photo.addEventListener("error", () => setPhotoMode("original"));
+});
+if (previews.some(photo => photo.complete && !photo.naturalWidth)) setPhotoMode("original");
+modes.forEach(button => {
+  button.hidden = button.disabled = false;
+  button.addEventListener("click", () => setPhotoMode(button.dataset.mode));
+});
 
 function displayView(index) {
   viewIndex = (index + robotViews.length) % robotViews.length;
   const view = robotViews[viewIndex];
-  const picture = view.querySelector("img").cloneNode();
+  const picture = previews[viewIndex].cloneNode();
   picture.loading = "eager";
   viewer.querySelector("#view-name").textContent = "V1 · " + view.querySelector("span").textContent;
   viewer.querySelector(".position").textContent = (viewIndex + 1) + " / " + robotViews.length;
   photoArea.replaceChildren(picture);
+  // Keep the small preview visible during the full photo's download. Swiping
+  // or switching versions can replace it before that download finishes.
+  if (mode === "enhanced") {
+    const full = new Image();
+    full.alt = picture.alt;
+    full.src = picture.dataset.full;
+    full.decode().then(() => {
+      if (picture.isConnected && viewer.open) picture.replaceWith(full);
+    }).catch(() => { /* The preview remains visible offline. */ });
+  }
 }
 robotViews.forEach((button, index) => button.addEventListener("click", () => {
   displayView(index);

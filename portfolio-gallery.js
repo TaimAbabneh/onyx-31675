@@ -48,7 +48,14 @@ const thumbnailButtons = slides.map((slide, index) => {
   image.width = 112;
   image.height = 84;
   image.decoding = "async";
-  image.src = "thumbs/" + original.getAttribute("src").replace(".jpg", ".webp");
+  const src = original.getAttribute("src");
+  const small = "thumbs/" + src.replace(".jpg", ".webp");
+  if (!navigator.connection?.saveData) {
+    // On dense screens, reuse the real slide instead of stretching a 112px thumbnail.
+    image.sizes = "(max-width: 760px) 60px, (max-width: 1100px) 96px, 116px";
+    image.srcset = small + " 112w, " + src + " " + original.getAttribute("width") + "w";
+  }
+  image.src = small;
   button.append(image);
   thumbs.append(button);
   slide.hidden = index !== 0;

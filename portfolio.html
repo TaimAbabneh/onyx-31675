@@ -7,7 +7,7 @@
   <title>Engineering Portfolio | ONYX Robotics #31675</title>
   <meta name="description" content="Explore the ONYX 2026–27 BIOBUZZ engineering portfolio, from our pollen intake design to match results in the Central Austin Robotics League.">
   <link rel="icon" href="onyx-kit-mark.png">
-  <link rel="stylesheet" href="site.css?v=v1photos">
+  <link rel="stylesheet" href="site.css?v=clear-photos-1">
   <link rel="stylesheet" href="portfolio.css?v=onyx26">
   <script defer src="navigation.js?v=v1photos"></script>
 </head>
@@ -99,7 +99,7 @@
       </header>
       <div class="pair">
         <figure class="practice"><img src="practice-27.jpg" width="482" height="340" alt="Four teammates work together on the chassis at floor level." loading="lazy" decoding="async"><figcaption>Assembling the chassis on the practice field.</figcaption></figure>
-        <figure class="practice"><img src="practice-08.jpg" width="482" height="341" alt="A standing teammate holds a yellow part while another works on a laptop." loading="lazy" decoding="async"><figcaption>The team reviews a part together at the workbench.</figcaption></figure>
+        <figure class="practice"><img class="practice-soft" src="practice-08.jpg" width="482" height="341" alt="A standing teammate holds a yellow part while another works on a laptop." loading="lazy" decoding="async"><figcaption>The team reviews a part together at the workbench.</figcaption></figure>
       </div>
       <div class="points">
           <div><h3>Our first season</h3><p>We competed as ICBC-Qur’antum Mechanics in DECODE. In March 2026, we finished third out of 24 teams in the Aero Division qualifying rounds at the Central Texas Regional Championship.</p></div>
@@ -178,7 +178,7 @@
           <div><h3>Capacity</h3><p>The storage box needs room for more than one ball. A second ball must be able to enter while the first stays inside.</p></div>
           <div><h3>Access</h3><p>Supporting a wheel with a motor and a bearing keeps the assembly simple. We can check the shaft and wheel separately.</p></div>
         </div>
-        <figure class="practice"><img src="practice-24.jpg" width="489" height="340" alt="A teammate kneels over the chassis holding a wired mechanism." loading="lazy" decoding="async"><figcaption>Checking how a wired assembly fits over the chassis.</figcaption></figure>
+        <figure class="practice"><img class="practice-soft" src="practice-24.jpg" width="489" height="340" alt="A teammate kneels over the chassis holding a wired mechanism." loading="lazy" decoding="async"><figcaption>Checking how a wired assembly fits over the chassis.</figcaption></figure>
       </div>
       <div class="note"><h3>The tradeoff</h3><p>A taller lip may hold balls more securely, but the wheels have to push each ball higher. The next test is to find the lowest lip that still prevents rollback.</p></div>
       <div class="print-end" aria-hidden="true"><span>ONYX Robotics &nbsp; / &nbsp; FTC 31675</span><span>BIOBUZZ &nbsp; 2026–27 &nbsp; / &nbsp; 07</span></div>
@@ -364,7 +364,7 @@
         <figcaption>Our alliance’s points in five qualifying matches at <a href="https://ftc-events.firstinspires.org/2026/USTXCECAM1/qualifications/3">CARL Meet 1</a>.</figcaption>
       </figure>
       <div class="pair">
-        <figure class="practice"><img src="practice-20.jpg" width="447" height="338" alt="A teammate points across the field beside an open laptop." loading="lazy" decoding="async"><figcaption>Reviewing the field from the driver’s side.</figcaption></figure>
+        <figure class="practice"><img class="practice-soft" src="practice-20.jpg" width="447" height="338" alt="A teammate points across the field beside an open laptop." loading="lazy" decoding="async"><figcaption>Reviewing the field from the driver’s side.</figcaption></figure>
         <div class="points">
           <div><h3>Our highest score</h3><p>In qualification 3, our alliance earned 20 points at the hive and 5 for parking. In the other four matches, our alliances earned no autonomous hive points.</p></div>
           <div><h3>What to test next</h3><p>Run the same routine from a marked starting spot. Record the robot’s ending position, then change the starting angle slightly and compare the runs.</p></div>
@@ -434,5 +434,18 @@
     </article>
   </div>
 </main>
+  <svg class="photo-filter" aria-hidden="true" width="0" height="0" focusable="false">
+    <defs>
+      <filter id="practice-detail" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+        <feGaussianBlur stdDeviation=".95" edgeMode="duplicate" result="base"/>
+        <feComposite in="SourceGraphic" in2="base" operator="arithmetic" k2="1.48" k3="-.48"/>
+        <feComponentTransfer>
+          <feFuncR type="gamma" amplitude=".99" exponent=".96"/>
+          <feFuncG type="gamma" amplitude="1.01" exponent=".96"/>
+          <feFuncB type="gamma" amplitude="1.045" exponent=".96"/>
+        </feComponentTransfer>
+      </filter>
+    </defs>
+  </svg>
 </body>
 </html>
