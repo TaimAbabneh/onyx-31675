@@ -7,12 +7,12 @@
   <title>ONYX Robotics | FTC Team 31675</title>
   <meta name="description" content="Meet ONYX Robotics, FTC Team 31675 in Cedar Park, Texas. Explore our engineering portfolio, match schedule and sponsors.">
   <meta property="og:title" content="ONYX Robotics | FTC Team 31675">
-  <meta property="og:description" content="Practice photos, meet dates and the student robot design from Cedar Park, Texas.">
+  <meta property="og:description" content="Meet ONYX, see our V1 robot and explore the 2026–27 BIOBUZZ season.">
   <link rel="icon" href="onyx-kit-mark.png">
-  <link rel="stylesheet" href="site.css?v=onyx26">
-  <script defer src="navigation.js?v=onyx26"></script>
-  <script defer src="portfolio-gallery.js?v=1"></script>
-  <script defer src="site.js?v=onyx26"></script>
+  <link rel="stylesheet" href="site.css?v=v1photos">
+  <script defer src="navigation.js?v=v1photos"></script>
+  <script defer src="portfolio-gallery.js?v=v1photos"></script>
+  <script defer src="site.js?v=v1photos"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -24,6 +24,7 @@
       <a href="#home" aria-current="location">Home</a>
       <a href="#about">About</a>
       <a href="#members">Team</a>
+      <a href="#robot">Robot</a>
       <a href="#season">Season</a>
       <a href="#sponsors">Sponsors</a>
       <a href="portfolio.html">Portfolio</a>
@@ -38,7 +39,11 @@
         <p class="eyebrow hero-eyebrow">FIRST Tech Challenge</p>
         <h1 id="home-title">ONYX <span>#31675</span></h1>
         <p class="hero-local">Islamic Center of Brushy Creek<br>Cedar Park, Texas</p>
-        <div class="hero-links"><a class="button" href="#members">Meet the team <span aria-hidden="true">&rarr;</span></a><a class="quiet-link" href="#schedule">Match schedule <span aria-hidden="true">&darr;</span></a></div>
+        <div class="hero-links">
+          <a class="button" href="#members">Meet the Team <svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+          <a class="button secondary" href="#robot">Our Robot <svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+        </div>
+        <a class="schedule-link" href="#schedule"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM7 3v4m10-4v4M3 10h18m-13 5h2m4 0h2"/></svg> Match Schedule</a>
       </div>
       <a class="field-photo" href="onyx-team-portrait-1600.webp?v=full-frame" aria-label="Open the full-size ONYX team photo">
         <img class="field-art" src="onyx-team-portrait-1600.webp?v=full-frame" srcset="onyx-team-portrait-800.webp?v=full-frame 800w, onyx-team-portrait-1120.webp?v=full-frame 1120w, onyx-team-portrait-1600.webp?v=full-frame 1600w" sizes="(max-width: 760px) 96vw, (max-width: 1565px) 60vw, 920px" width="1600" height="1200" alt="ONYX teammates in black team shirts stand with their robot and its blue 31675 number plate." fetchpriority="high">
@@ -49,51 +54,42 @@
     <div class="container mission-grid">
       <div class="mission-copy">
         <h2 id="about-heading">About the Team</h2>
-        <p class="mission-lead">We&rsquo;re a team of ten students from the Islamic Center of Brushy Creek in Cedar Park, Texas, who design, build, and program robots together.</p>
-        <p>We compete in FIRST Tech Challenge, designing, building, and programming robots as a team. At practice, an idea might start as a sketch, take shape as a CAD model, become a part on our robot, and finally come to life through code. Each of us brings different skills and ideas to the table, but every contribution matters. When we step onto the field, all those individual efforts come together as one team.</p>
+        <p>We&rsquo;re ten students from the Islamic Center of Brushy Creek in Cedar Park, Texas. Together, we design, build and program robots for FIRST Tech Challenge.</p>
+        <p>At practice, one of us sketches an idea, another models it in CAD, and the rest of us fit the part to the robot and write the code that makes it move.</p>
+        <div id="mission">
+          <h3>Our mission</h3>
+          <p>We want more students in our community to see themselves as engineers. We share what we build, what breaks and how we fix it.</p>
+        </div>
       </div>
-      <figure class="practice-print">
-        <img src="practice-25.jpg" width="490" height="335" alt="Two ONYX teammates working with a laptop and motor beside the robot." decoding="async" loading="lazy">
-        <figcaption>Motor testing at practice <a href="#team-photos">View gallery <span aria-hidden="true">&rarr;</span></a></figcaption>
-      </figure>
-    </div>
-  </section>
-  <section id="mission" aria-labelledby="mission-heading">
-    <div class="container mission-statement">
-      <h2 id="mission-heading">Our mission</h2>
-      <p>We want more students in our community to see themselves as engineers. By sharing what we build, what breaks, and how we fix it, we hope to give the next student the confidence to try an idea of their own.</p>
+      <a class="practice-print" href="#team-photos">
+        <img src="practice-25.jpg" width="490" height="335" alt="Two ONYX teammates testing a motor beside the robot." decoding="async" loading="lazy">
+        <span>Practice photos <svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </a>
     </div>
   </section>
   <section id="members" class="roster container" aria-labelledby="members-heading">
-    <header class="roster-heading">
-      <h2 id="members-heading">Meet the team</h2>
-      <a class="gallery-link" href="#team-photos">Practice photos <span aria-hidden="true">&darr;</span></a>
+    <header class="section-line">
+      <div>
+        <h2 id="members-heading">Meet the Team</h2>
+        <p class="captain">Team captain <strong>Ibrahim</strong></p>
+      </div>
+      <a class="gallery-link inline-link" href="#team-photos"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2ZM3 16l5-5 7 7m-2-2 4-4 4 4M14 8.5a1 1 0 1 0 2 0 1 1 0 1 0-2 0"/></svg> Practice photos</a>
     </header>
-    <div class="leadership">
-        <article class="member leader">
-          <div class="member-mark" aria-hidden="true"><img src="onyx-kit-mark.png" alt="" width="36" height="36"></div>
-          <div><p class="member-role">Mentorship</p><h3>Team coach</h3></div>
-        </article>
-        <article class="member leader">
-          <div class="member-mark" aria-hidden="true">I</div>
-          <div><p class="member-role">Team captain</p><h3>Ibrahim</h3></div>
-        </article>
-    </div>
     <div class="profile-list">
         <article class="member profile">
           <div class="member-mark" aria-hidden="true">TM</div>
           <div class="member-name"><p class="member-role">Hardware design</p><h3>Taafeef Muntasir</h3></div>
-          <div class="member-copy"><p>Hi, I&rsquo;m Taafeef! I like geometry and soccer. At practice, I use CAD to turn a teammate&rsquo;s idea into a part we can actually put on the robot.</p><p class="goal"><strong>What is my goal for team ONYX?</strong> I&rsquo;d love to see one of my designs on the field at Worlds.</p></div>
+          <div class="member-copy"><p>Hi, I&rsquo;m Taafeef! I like geometry and soccer. At practice, I use CAD to turn a teammate&rsquo;s idea into a part we can actually put on the robot.</p><p class="goal"><strong>My goal for ONYX?</strong> I&rsquo;d love to see one of my designs on the field at Worlds.</p></div>
         </article>
         <article class="member profile" id="zain-qadri">
           <img class="member-portrait" src="zain-qadri.webp" width="360" height="450" alt="Zain Qadri" loading="lazy" decoding="async">
           <div class="member-name"><p class="member-role">Software</p><h3>Zain Qadri</h3></div>
-          <div class="member-copy"><p>Hey, I&rsquo;m Zain. I write our autonomous and TeleOp code. When the robot does something I definitely didn&rsquo;t ask it to do, I get to figure out why. Outside practice, I play video games and basketball.</p><p class="goal"><strong>What is my goal for team ONYX?</strong> I want to see our code run at Worlds.</p></div>
+          <div class="member-copy"><p>Hey, I&rsquo;m Zain. I write our autonomous and TeleOp code. My favorite bugs are the ones that make the robot do something I never asked it to do. I also play basketball and video games.</p><p class="goal"><strong>My goal for ONYX?</strong> I want to see our code run at Worlds.</p></div>
         </article>
         <article class="member profile">
           <div class="member-mark" aria-hidden="true">TA</div>
           <div class="member-name"><p class="member-role">Hardware</p><h3>Taim Ababneh</h3></div>
-          <div class="member-copy"><p>Hi, I&rsquo;m Taim! I design parts in CAD and help assemble them. My favorite part is tracking down why something won&rsquo;t move, fixing it, and trying again. I&rsquo;m also into basketball and video games.</p><p class="goal"><strong>What is my goal for team ONYX?</strong> I want to win Worlds with our team.</p></div>
+          <div class="member-copy"><p>Hi, I&rsquo;m Taim! I design parts in CAD and help assemble the robot. I love figuring out why a part won&rsquo;t move and getting it working. I also play basketball and video games.</p><p class="goal"><strong>My goal for ONYX?</strong> I want to win Worlds with our team.</p></div>
         </article>
     </div>
   </section>
@@ -101,14 +97,17 @@
     <div class="container gallery" role="region" aria-label="Practice photo gallery" tabindex="0">
       <div class="gallery-copy">
         <h2 id="gallery-heading">Practice photos</h2>
-        <div class="current-photo" aria-live="polite" aria-atomic="true">
-          <p class="position">Photo <span id="photo-position">1</span> of 16</p>
-          <p id="photo-error" role="status" hidden></p>
-          <p id="photo-caption">Four teammates work together on the chassis at floor level.</p>
+        <div class="photo-controls">
+          <button class="round previous" type="button" aria-label="Previous photo" aria-controls="team-photos-track" hidden><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg></button>
+          <div class="current-photo" aria-live="polite" aria-atomic="true">
+            <span class="position"><span id="photo-position">1</span> / 16</span>
+            <span class="sr-only" id="photo-caption"></span>
+          </div>
+          <button class="round next" type="button" aria-label="Next photo" aria-controls="team-photos-track" hidden><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg></button>
         </div>
+        <p id="photo-error" role="status" hidden></p>
       </div>
       <div class="photo-stage">
-        <button class="arrow previous" type="button" aria-label="Previous photo" aria-controls="team-photos-track" hidden>←</button>
         <div class="paper">
           <ul id="team-photos-track" class="slides" aria-label="Practice photos" tabindex="0">
                 <li><img src="practice-27.jpg" width="482" height="340" alt="Four teammates work together on the chassis at floor level." loading="lazy" decoding="async"></li>
@@ -129,9 +128,50 @@
                 <li><img src="practice-04.jpg" width="481" height="340" alt="The team sits together between the workshop benches." loading="lazy" decoding="async"></li>
           </ul>
         </div>
-        <button class="arrow next" type="button" aria-label="Next photo" aria-controls="team-photos-track" hidden>→</button>
       </div>
       <div class="thumbs" aria-label="Choose a practice photo" role="group" hidden></div>
+    </div>
+  </section>
+  <section id="robot" aria-labelledby="robot-heading">
+    <div class="container robot-inner">
+      <header class="section-line">
+        <h2 id="robot-heading">Our Robot <span class="version">V1</span></h2>
+        <a class="inline-link" href="portfolio.html#process">Engineering portfolio <svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      </header>
+      <div class="machines">
+        <button class="machine" type="button" aria-label="View V1 · Three-quarter" aria-haspopup="dialog">
+          <img src="v1-angle.svg" alt="V1 from the rear corner, showing the frame, electronics and upper assembly." decoding="async" loading="lazy" width="360" height="340">
+          <span>Three-quarter</span><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </button>
+        <button class="machine" type="button" aria-label="View V1 · Front" aria-haspopup="dialog">
+          <img src="v1-front.svg" alt="Front rollers, intake and top plate on the ONYX V1 robot." decoding="async" loading="lazy" width="360" height="340">
+          <span>Front</span><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </button>
+        <button class="machine" type="button" aria-label="View V1 · Rear" aria-haspopup="dialog">
+          <img src="v1-rear.svg" alt="The back of the robot with wiring and electronics exposed." decoding="async" loading="lazy" width="360" height="340">
+          <span>Rear</span><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </button>
+        <button class="machine" type="button" aria-label="View V1 · Overhead" aria-haspopup="dialog">
+          <img src="v1-top.svg" alt="V1 from above, with the rollers along the top edge." decoding="async" loading="lazy" width="360" height="340">
+          <span>Overhead</span><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </button>
+        <button class="machine" type="button" aria-label="View V1 · Side" aria-haspopup="dialog">
+          <img src="v1-side.svg" alt="The robot’s frame and upper assembly in profile." decoding="async" loading="lazy" width="360" height="340">
+          <span>Side</span><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </button>
+      </div>
+      <dialog id="robot-viewer" aria-labelledby="view-name">
+        <div class="viewer-bar">
+          <h3 id="view-name" aria-live="polite">V1</h3>
+          <form method="dialog"><button class="round" aria-label="Close" autofocus><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form>
+        </div>
+        <div class="viewer-photo"></div>
+        <div class="viewer-controls">
+          <button type="button" class="round" aria-label="Previous robot view"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg></button>
+          <span class="position"></span>
+          <button type="button" class="round" aria-label="Next robot view"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg></button>
+        </div>
+      </dialog>
     </div>
   </section>
   <section id="season" aria-labelledby="season-title">
@@ -167,7 +207,7 @@
           <h3>The game</h3>
           <p>Robots collect pollen and nectar to score in the hive and flowers. Each match opens with 30 seconds of autonomous play, followed by two minutes of driver control.</p>
           <a class="text-link" href="https://ftc-resources.firstinspires.org/ftc/game">Official game manual ↗</a>
-          <details id="intake"><summary>Pollen intake design</summary><p>Our student-designed Onshape intake fits inside an 18-inch cube. A ramp guides each ball to two flex wheels, which draw it over a lip into the bin. The lip keeps the ball from rolling out.</p><a class="text-link" href="portfolio.html#pollen-intake">See the intake design in our portfolio</a></details>
+          <details id="intake"><summary>Pollen intake design</summary><p>Our Onshape concept uses two flex wheels to pull each ball up a ramp. A lip keeps the ball inside the bin.</p><a class="text-link" href="portfolio.html#pollen-intake">Intake diagrams</a></details>
         </div>
       </div>
       <section class="rookie" id="rookie-season" aria-labelledby="rookie-heading">
@@ -183,13 +223,13 @@
   </section>
   <section id="sponsors" aria-labelledby="sponsor-title">
     <div class="container sponsor-inner">
-      <h2 id="sponsor-title">Our sponsors</h2>
+      <h2 id="sponsor-title">Our Sponsors</h2>
       <ul class="sponsor-list">
         <li><h3>Layne&rsquo;s Chicken Fingers</h3><img src="sponsor-laynes.webp" width="410" height="138" alt="" decoding="async" loading="lazy"></li>
         <li><h3>Round Rock Pharmacy</h3><img src="sponsor-round-rock.webp" width="510" height="93" alt="" decoding="async" loading="lazy"></li>
       </ul>
       <div class="sponsor-links" id="support">
-        <a class="button" href="https://www.zeffy.com/en-US/donation-form/donate-to-icbc-robotica">Donate to ONYX <span aria-hidden="true">&nearr;</span></a>
+        <a class="button" href="https://www.zeffy.com/en-US/donation-form/donate-to-icbc-robotica">Donate to ONYX <svg class="icon" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
         <a class="text-link" id="contact" href="mailto:Robotics@icbrushycreek.org">Robotics@icbrushycreek.org</a>
       </div>
     </div>

@@ -31,7 +31,7 @@
   if (document.body.classList.contains("portfolio-page")) {
     function followOldLink() {
       const id = location.hash.slice(1);
-      const sections = ["members","team","team-photos","pit-thoughts","zain-qadri","about","mission","season","schedule","intake","rookie-season","sponsors","support","contact"];
+      const sections = ["members","team","team-photos","pit-thoughts","zain-qadri","about","mission","robot","season","schedule","intake","rookie-season","sponsors","support","contact"];
       if (sections.includes(id)) location.replace("index.html#" + id);
     }
     followOldLink();

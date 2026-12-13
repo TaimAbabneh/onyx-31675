@@ -67,3 +67,49 @@ if (upcoming) {
   event.classList.add("upcoming");
   event.querySelector(".event-copy").append(label);
 }
+
+// Keep the five robot views in the page and reuse their photos in the viewer.
+const robotViews = Array.from(document.querySelectorAll(".machine"));
+const viewer = document.getElementById("robot-viewer");
+const photoArea = viewer.querySelector(".viewer-photo");
+const [backView, forwardView] = viewer.querySelectorAll(".viewer-controls button");
+let viewIndex = 0;
+
+function displayView(index) {
+  viewIndex = (index + robotViews.length) % robotViews.length;
+  const view = robotViews[viewIndex];
+  const picture = view.querySelector("img").cloneNode();
+  picture.loading = "eager";
+  viewer.querySelector("#view-name").textContent = "V1 · " + view.querySelector("span").textContent;
+  viewer.querySelector(".position").textContent = (viewIndex + 1) + " / " + robotViews.length;
+  photoArea.replaceChildren(picture);
+}
+robotViews.forEach((button, index) => button.addEventListener("click", () => {
+  displayView(index);
+  viewer.showModal();
+}));
+backView.addEventListener("click", () => displayView(viewIndex - 1));
+forwardView.addEventListener("click", () => displayView(viewIndex + 1));
+viewer.addEventListener("keydown", event => {
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.key === "ArrowLeft") displayView(viewIndex - 1);
+  if (event.key === "ArrowRight") displayView(viewIndex + 1);
+});
+viewer.addEventListener("click", event => {
+  if (event.target !== viewer) return;
+  const box = viewer.getBoundingClientRect();
+  if (event.clientX < box.left || event.clientX > box.right ||
+      event.clientY < box.top || event.clientY > box.bottom) viewer.close();
+});
+let startTouch;
+photoArea.addEventListener("touchstart", event => {
+  startTouch = event.touches.length === 1 ? event.touches[0] : null;
+}, {passive:true});
+photoArea.addEventListener("touchend", event => {
+  if (!startTouch) return;
+  const dx = event.changedTouches[0].clientX - startTouch.clientX;
+  const dy = event.changedTouches[0].clientY - startTouch.clientY;
+  startTouch = null;
+  if (Math.abs(dx) > 38 && Math.abs(dx) > Math.abs(dy) * 1.5) displayView(viewIndex + (dx < 0 ? 1 : -1));
+}, {passive:true});
+photoArea.addEventListener("touchcancel", () => { startTouch = null; });

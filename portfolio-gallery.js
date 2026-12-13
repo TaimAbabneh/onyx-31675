@@ -68,7 +68,7 @@ function selectThumb(index) {
   button.tabIndex = 0;
   button.setAttribute("aria-current", "true");
   const delta = button.getBoundingClientRect().left - thumbs.getBoundingClientRect().left;
-  if (delta < 0 || delta + button.offsetWidth > thumbs.clientWidth) {
+  if (thumbs.scrollWidth > thumbs.clientWidth && (delta < 0 || delta + button.offsetWidth > thumbs.clientWidth)) {
     thumbs.scrollBy({left:delta - (thumbs.clientWidth - button.offsetWidth) / 2,
       behavior:reducedMotion.matches ? "instant" : "smooth"});
   }
