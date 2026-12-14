@@ -80,6 +80,42 @@ const previews = robotViews.map(button => button.querySelector("img"));
 let viewIndex = 0;
 let mode = "enhanced";
 
+const versionTabs = Array.from(document.querySelectorAll(".robot-tabs [role=tab]"));
+function selectVersion(selected) {
+  versionTabs.forEach(tab => {
+    const active = tab === selected;
+    tab.setAttribute("aria-selected", String(active));
+    tab.tabIndex = active ? 0 : -1;
+    document.getElementById(tab.getAttribute("aria-controls")).hidden = !active;
+  });
+  choice.hidden = selected.id !== "robot-v1";
+}
+function followVersionLink() {
+  const id = location.hash === "#robot" ? "robot-v1" : location.hash.slice(1);
+  const linked = versionTabs.find(tab => tab.id === id);
+  if (linked) selectVersion(linked);
+}
+versionTabs.forEach((tab, index) => {
+  tab.addEventListener("click", () => {
+    selectVersion(tab);
+    history.replaceState(history.state, "", "#" + tab.id);
+  });
+  tab.addEventListener("keydown", event => {
+    if (event.altKey || event.ctrlKey || event.metaKey) return;
+    const count = versionTabs.length;
+    const next = {
+      ArrowLeft: (index + count - 1) % count, ArrowRight: (index + 1) % count,
+      Home: 0, End: count - 1
+    }[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    versionTabs[next].focus({preventScroll:true});
+    versionTabs[next].click();
+  });
+});
+followVersionLink();
+window.addEventListener("hashchange", followVersionLink);
+
 function setPhotoMode(nextMode) {
   if (mode === nextMode) return;
   mode = nextMode;
