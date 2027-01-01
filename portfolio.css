@@ -120,7 +120,7 @@
   .pdf-download { padding-inline: 16px; }
   .book aside { position: sticky; top: 66px; z-index: 4; padding-block: 8px; margin-block: -8px; background: #e8eff2; box-shadow: 0 0 0 1px #e8eff2; }
   .book-tools { position: relative; top: auto; }
-  .folio { scroll-margin-top: 65px; }
+  .folio, #portfolio-mission { scroll-margin-top: 65px; }
 }
 @media screen and (max-width: 840px) {
   .book aside { top: 60px; }
@@ -187,7 +187,8 @@
   .folio .pair { gap: .24in; }
   .folio .practice img { max-height: 3.8in; object-fit: contain; }
   .folio .drawing svg { height: 3in; }
-  #cover, #community, #process, #pollen-intake { gap: .38in; }
+  #cover, #process, #pollen-intake { gap: .38in; }
+  #community { gap: .31in; }
   #overview { gap: .27in; }
   #workshop, #funding { gap: .46in; }
   #overview .directory > div, #overview .chapters a { padding-block: .68em; }

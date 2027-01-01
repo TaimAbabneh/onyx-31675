@@ -46,7 +46,7 @@ nav a[aria-current]::after, nav a:focus-visible::after { transform: scaleX(1); }
 #season { border-top: 1px solid var(--line); background: #fff; }
 .season-inner, .sponsor-inner, .gallery { padding-block: var(--space); }
 .section-heading .kicker { margin-bottom: .4rem; }
-#schedule, .profile { scroll-margin-top: 16px; }
+#schedule, .profile, #mission, #portfolio-mission { scroll-margin-top: 16px; }
 .sub, .event-copy > span, .season-notes p, .award-grid dd { color: var(--muted); }
 .sub, .season-notes h3 + p { margin-top: .4rem; }
 .events { padding: 0; margin-top: .85rem; list-style: none; }
@@ -157,8 +157,8 @@ summary { padding: .8rem 0; font-weight: 650; }
 .mission-grid { padding-top: var(--space); grid-template-columns: 1fr 1.25fr; row-gap: clamp(24px,2.6vw,36px); }
 .mission-copy p { font-size: clamp(1rem,1.3vw,1.11rem); color: var(--muted); max-width: 60ch; }
 .mission-copy h2 + p { margin-top: .8em; color: #081a28; font-size: clamp(1.14rem,1.62vw,1.37rem); letter-spacing: -.015em; line-height: 1.42; font-weight: 550; }
-#mission { grid-column: 1 / -1; border-left: 3px solid #70b4dd; padding-left: 18px; }
-#mission p { margin-top: .45em; max-width: 94ch; text-wrap: pretty; }
+#mission { grid-column: 1 / -1; }
+#mission p { margin-top: .45em; max-width: 80ch; text-wrap: pretty; }
 #mission h3 { font-size: clamp(1.25rem,1.8vw,1.5rem); }
 .roster { padding-block: var(--space); border-top: 1px solid var(--line); }
 .roster:focus, .gallery:focus:not(:focus-visible) { outline: none; }
