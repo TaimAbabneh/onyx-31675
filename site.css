@@ -162,8 +162,6 @@ summary { padding: .8rem 0; font-weight: 650; }
 #mission h3 { font-size: clamp(1.25rem,1.8vw,1.5rem); }
 .roster { padding-block: var(--space); border-top: 1px solid var(--line); }
 .roster:focus, .gallery:focus:not(:focus-visible) { outline: none; }
-.captain { color: var(--muted); margin-top: 10px; }
-.captain strong { color: #101d29; margin-left: 3px; }
 .profile-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(14px,1.6vw,24px); }
 .member {
   padding: clamp(18px,2vw,28px); border-radius: 16px; background: #f2f6fa; display: grid;
@@ -172,13 +170,20 @@ summary { padding: .8rem 0; font-weight: 650; }
 .member-portrait, .member-mark {
   width: clamp(54px,5.2vw,72px); height: auto; aspect-ratio: 1; border-radius: 50%; object-fit: cover; object-position: 50% 28%;
 }
-.member-mark { display: grid; place-items: center; font-size: 1.22rem; font-weight: 740; letter-spacing: -.035em; color: #155075; background: #d0e7f7; }
-.member:nth-child(3) .member-mark { color: #264261; background: #dbe2f3; }
+.member-mark {
+  padding: clamp(12px,1.2vw,17px); color: #155075; background: #d5eaf8;
+  fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linejoin: round; stroke-linecap: round;
+}
+.member:nth-child(3n + 4) .member-mark { color: #344f76; background: #dfe7f6; }
+.member.captain { grid-column: 1/-1; background: #e5f1f9; }
+.captain .member-mark { color: var(--ice); background: #10273b; }
 .member h3 { margin-top: 3px; font-size: clamp(1.18rem,1.64vw,1.52rem); line-height: 1.14; letter-spacing: -.038em; }
 .member-role { font-size: .7rem; letter-spacing: .05em; }
-.member-copy { grid-column: 1/-1; color: #162838; align-self: stretch; display: flex; flex-direction: column; gap: 18px; }
-.goal { margin-top: auto; border-top: 1px solid #d1dee7; padding-top: 14px; font-size: .95rem; }
-.goal strong { display: block; color: #0e2033; margin-bottom: 3px; }
+.member-copy { grid-column: 1/-1; color: #162838; align-self: start; text-wrap: pretty; }
+@media (min-width:681px) {
+  .captain { grid-template-columns: auto minmax(122px,.4fr) 1.5fr; grid-template-rows: auto; }
+  .captain .member-copy { grid-column: auto; align-self: center; max-width: 81ch; }
+}
 .gallery { grid-template-columns: 1fr 1.25fr; align-items: end; row-gap: 22px; padding-top: clamp(32px,3.2vw,48px); }
 .gallery h2 { font-size: clamp(1.75rem,3vw,2.6rem); }
 .gallery-copy { display: flex; gap: 12px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
@@ -302,12 +307,10 @@ body:has(#robot-viewer[open]) { overflow: hidden; }
   .mission-grid, .gallery { column-gap: 32px; }
   .member { gap: 14px 10px; }
 }
+@media (max-width:1000px) {
+  .profile-list { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
 @media (max-width:910px) {
-  .profile-list { grid-template-columns: minmax(0,1fr); }
-  .member { grid-template-columns: 64px minmax(130px,.6fr) minmax(0,1.5fr); grid-template-rows: auto; align-items: start; padding: 22px; gap: 14px; }
-  .member-name { padding-top: 4px; }
-  .member-copy { grid-column: auto; gap: 12px; }
-  .member-portrait, .member-mark { width: 64px; }
   .season-grid { gap: 30px; }
 }
 @media (max-width:760px) {
@@ -325,11 +328,6 @@ body:has(#robot-viewer[open]) { overflow: hidden; }
   .mission-grid { gap: .8rem; }
   .mission-copy p { max-width: none; }
   #mission { margin-top: .8rem; }
-  .member { grid-template-columns: 60px minmax(0,1fr); align-items: center; padding: 20px; }
-  .member-portrait, .member-mark { width: 60px; }
-  .member-copy { grid-column: 1/-1; }
-  .member-name { padding: 0; }
-  .member h3 { font-size: 1.3rem; }
   .gallery { width: min(510px,calc(100% - 32px)); row-gap: 12px; }
   .gallery-copy { display: contents; }
   .gallery-copy h2 { grid-row: 1; }
@@ -348,6 +346,11 @@ body:has(#robot-viewer[open]) { overflow: hidden; }
   .machine span { left: 12px; bottom: 9px; font-size: .87rem; }
   .machine .icon { right: 10px; bottom: 11px; width: 16px; height: 16px; }
   .sponsor-links { justify-content: center; gap: 12px 24px; }
+}
+@media (max-width:680px) {
+  .profile-list { grid-template-columns: minmax(0,1fr); }
+  .member { padding: 20px; gap: 13px; }
+  .member h3 { font-size: 1.3rem; }
 }
 @media (max-width: 600px) {
   .section-line { flex-direction: column; align-items: start; gap: 8px; margin-bottom: 15px; }
