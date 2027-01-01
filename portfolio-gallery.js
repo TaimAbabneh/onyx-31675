@@ -5,6 +5,7 @@ const track = gallery.querySelector(".slides");
 const slides = Array.from(track.children);
 const thumbs = gallery.querySelector(".thumbs");
 const position = document.getElementById("photo-position");
+document.getElementById("photo-total").textContent = String(slides.length);
 const caption = document.getElementById("photo-caption");
 const previous = gallery.querySelector(".previous");
 const next = gallery.querySelector(".next");
@@ -49,10 +50,11 @@ const thumbnailButtons = slides.map((slide, index) => {
   image.height = 84;
   image.decoding = "async";
   const src = original.getAttribute("src");
-  const small = "thumbs/" + src.replace(".jpg", ".webp");
-  if (!navigator.connection?.saveData) {
+  // Small WebP originals can serve both the thumbnail and the full slide.
+  const small = src.endsWith(".jpg") ? "thumbs/" + src.replace(".jpg", ".webp") : src;
+  if (small !== src && !navigator.connection?.saveData) {
     // On dense screens, reuse the real slide instead of stretching a 112px thumbnail.
-    image.sizes = "(max-width: 760px) 60px, (max-width: 1100px) 96px, 116px";
+    image.sizes = "(max-width: 840px) 60px, " + (index === 0 ? "155px" : "74px");
     image.srcset = small + " 112w, " + src + " " + original.getAttribute("width") + "w";
   }
   image.src = small;
@@ -142,6 +144,12 @@ if ("IntersectionObserver" in window) {
   nearby.observe(gallery);
 } else {
   warmNeighbors();
+}
+// Shared links use the file name so gallery reordering won't change the photo.
+if (location.hash === "#team-photos") {
+  const requested = new URLSearchParams(location.search).get("photo");
+  const index = slides.findIndex(slide => slide.firstElementChild.getAttribute("src") === requested);
+  if (index > 0) showPhoto(index, 1);
 }
 previous.addEventListener("click", () => showPhoto(photoIndex - 1, -1));
 next.addEventListener("click", () => showPhoto(photoIndex + 1, 1));
